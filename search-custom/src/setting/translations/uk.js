@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "Зопарк",
         animationDurationMs: "Тривалість анімації (ms)",
         openPopupOnResultSelect: "Відкрита поштова скринька на результат виберіть",
-        placement: "Розташування",
+        placement: "Місце",
         whereTheSearchBoxAppears: "Де з'являється вікно пошуку",
         inTheWidgetWherePlaced: "У віджеті (де розміщено)",
         dockedOnTheMap: "На карті",

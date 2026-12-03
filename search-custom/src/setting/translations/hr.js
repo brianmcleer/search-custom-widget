@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "Animiraj uvećanje",
         animationDurationMs: "Trajanje animacije (ms)",
         openPopupOnResultSelect: "Otvori skočni pri odabiru rezultata",
-        placement: "Raspored",
+        placement: "Mjesto",
         whereTheSearchBoxAppears: "Gdje se pojavljuje okvir za pretraživanje",
         inTheWidgetWherePlaced: "U widgetu (gdje se nalazi)",
         dockedOnTheMap: "Usidren na karti",

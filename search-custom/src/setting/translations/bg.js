@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "Анимиране на мащаба",
         animationDurationMs: "Продължителност на анимацията (ms)",
         openPopupOnResultSelect: "Отваряне на изскачането при избор на резултат",
-        placement: "Поставяне",
+        placement: "Място",
         whereTheSearchBoxAppears: "Където се появява полето за търсене",
         inTheWidgetWherePlaced: "В джаджата (където е поставена)",
         dockedOnTheMap: "Докачена на картата",

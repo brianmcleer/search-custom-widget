@@ -148,7 +148,7 @@ System.register([], function (e) {
         searchTemplate: "搜索模板",
         locationType: "位置型態",
         default: "預設",
-        street: "街道圖",
+        street: "街道",
         rooftop: "屋顶",
         remove: "移除",
         removeSearchSourceName: "移除搜尋來源 {name}",

@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "ย่อ/ ขยาย",
         animationDurationMs: "ช่วงเวลาเคลื่อนไหว (ms)",
         openPopupOnResultSelect: "เปิดป๊อปอัปเมื่อเลือกผลลัพธ์",
-        placement: "ตำแหน่ง",
+        placement: "ตําแหน่ง",
         whereTheSearchBoxAppears: "ที่กล่องการค้นหาปรากฏ",
         inTheWidgetWherePlaced: "ในวิดเจ็ต (ตามที่วางเอาไว้)",
         dockedOnTheMap: "ติดอยู่บนแผนที่",

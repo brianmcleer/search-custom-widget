@@ -124,7 +124,7 @@ System.register([], function (e) {
         dragToReorder: "Přetáhněte na novou objednávku",
         sourceName: "Zdroj {name}",
         unnamed: "(nejmenovaný)",
-        name: "Název",
+        name: "Jméno",
         placeholder: "Zástupný znak",
         boundToAppDataSource: "Svázaný na zdroj dat aplikace",
         manageWhichDataSourcesAreAvailable: ". Správa, které zdroje dat jsou k dispozici v \"App zdroje dat\" picker níže.",

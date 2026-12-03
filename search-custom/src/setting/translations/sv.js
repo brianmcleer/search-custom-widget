@@ -148,7 +148,7 @@ System.register([], function (e) {
         searchTemplate: "Sök mall",
         locationType: "Platstyp",
         default: "Standard",
-        street: "Gata",
+        street: "Street Street",
         rooftop: "Rooftop",
         remove: "Ta bort",
         removeSearchSourceName: "Ta bort sökkälla {name}",

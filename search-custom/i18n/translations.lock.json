@@ -919,8 +919,8 @@
         "fr": {
           "file": "76c5dd1e1da6",
           "counts": {
-            "esri": 14,
-            "esri-check": 1,
+            "esri": 15,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
@@ -1899,8 +1899,8 @@
         "pl": {
           "file": "07d1f7956231",
           "counts": {
-            "esri": 14,
-            "esri-check": 1,
+            "esri": 15,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
@@ -2384,8 +2384,8 @@
         "sl": {
           "file": "de51aec5c783",
           "counts": {
-            "esri": 14,
-            "esri-check": 1,
+            "esri": 15,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
@@ -2709,8 +2709,8 @@
         "tr": {
           "file": "1ec34e485f68",
           "counts": {
-            "esri": 13,
-            "esri-check": 1,
+            "esri": 14,
+            "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
@@ -3436,14 +3436,14 @@
       },
       "locales": {
         "ar": {
-          "file": "c984b9ca44c4",
+          "file": "c73241738e33",
           "counts": {
-            "esri": 55,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -3713,6 +3713,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "التنسيب",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "حيث يظهر صندوق البحث",
               "src": "machine",
@@ -3947,6 +3952,11 @@
               "t": "نوع الموقع",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "الشارع",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Rooftop",
@@ -4346,14 +4356,14 @@
           }
         },
         "bg": {
-          "file": "8824b3963df9",
+          "file": "3a2ae9b916f2",
           "counts": {
-            "esri": 56,
-            "esri-check": 4,
+            "esri": 55,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -4608,6 +4618,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Място",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Където се появява полето за търсене",
               "src": "machine",
@@ -4842,6 +4857,11 @@
               "t": "Вид местоположение",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Улица",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Покрив",
@@ -5241,14 +5261,14 @@
           }
         },
         "bs": {
-          "file": "405bcfdc31bc",
+          "file": "e1f50d23b972",
           "counts": {
-            "esri": 58,
+            "esri": 56,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 172,
+            "machine": 174,
             "stale": 0,
             "missing": 4
           },
@@ -5503,6 +5523,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Položaj",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Gdje se pojavljuje okvir za pretragu",
               "src": "machine",
@@ -5732,6 +5757,11 @@
               "t": "Tip lokacije",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Krov",
@@ -6116,14 +6146,14 @@
           }
         },
         "ca": {
-          "file": "4560148c881a",
+          "file": "ef9159653cf1",
           "counts": {
-            "esri": 54,
-            "esri-check": 4,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -6388,6 +6418,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Emplaçament",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "A on apareix la caixa de cerca",
               "src": "machine",
@@ -6622,6 +6657,11 @@
               "t": "Tipus d' emplaçament",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Carrer",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Towertop",
@@ -7021,14 +7061,14 @@
           }
         },
         "cs": {
-          "file": "8460c163a866",
+          "file": "1666fc5030d9",
           "counts": {
-            "esri": 53,
-            "esri-check": 4,
+            "esri": 50,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -7293,6 +7333,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Umístění",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kde se objeví vyhledávací pole",
               "src": "machine",
@@ -7532,6 +7577,11 @@
               "t": "Typ umístění",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulice",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Střecha",
@@ -7933,12 +7983,12 @@
         "da": {
           "file": "85e04c45c9a2",
           "counts": {
-            "esri": 55,
+            "esri": 53,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 181,
             "stale": 0,
             "missing": 0
           },
@@ -8198,6 +8248,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Placering",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Hvor søgefeltet vises",
               "src": "machine",
@@ -8437,6 +8492,11 @@
               "t": "Placeringstype",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Gade",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Tagtop",
@@ -8843,12 +8903,12 @@
         "de": {
           "file": "6f1655484d61",
           "counts": {
-            "esri": 54,
+            "esri": 52,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 178,
+            "machine": 180,
             "stale": 0,
             "missing": 0
           },
@@ -9118,6 +9178,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Platzierung",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Wo das Suchfeld erscheint",
               "src": "machine",
@@ -9357,6 +9422,11 @@
               "t": "Ortstyp",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Straße",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Dach",
@@ -9758,12 +9828,12 @@
         "el": {
           "file": "11981d3bd5eb",
           "counts": {
-            "esri": 58,
+            "esri": 56,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -10018,6 +10088,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Τοποθέτηση",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Πού εμφανίζεται το πλαίσιο αναζήτησης",
               "src": "machine",
@@ -10252,6 +10327,11 @@
               "t": "Τύπος τοποθεσίας",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Οδός",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Οροφή",
@@ -10651,14 +10731,14 @@
           }
         },
         "es": {
-          "file": "d2d045ed3f50",
+          "file": "8bb85dc4ae15",
           "counts": {
-            "esri": 59,
-            "esri-check": 1,
+            "esri": 56,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -10913,6 +10993,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Lugar",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Donde aparece el cuadro de búsqueda",
               "src": "machine",
@@ -11147,6 +11232,11 @@
               "t": "Tipo de ubicación",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Rooftop",
@@ -11546,14 +11636,14 @@
           }
         },
         "et": {
-          "file": "531f524a257e",
+          "file": "e2e7ca1c9f49",
           "counts": {
-            "esri": 59,
+            "esri": 54,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 177,
+            "machine": 182,
             "stale": 0,
             "missing": 0
           },
@@ -11808,6 +11898,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Paigutus",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kus otsingukast ilmub",
               "src": "machine",
@@ -12043,6 +12138,11 @@
               "src": "machine",
               "h": "8bab2712e213"
             },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
+            },
             "rooftop": {
               "t": "Katuse",
               "src": "machine",
@@ -12067,6 +12167,11 @@
               "t": "Doki hüpik",
               "src": "machine",
               "h": "6c287fcfec00"
+            },
+            "auto": {
+              "t": "Auto",
+              "src": "machine",
+              "h": "c614ba7c453c"
             },
             "autoDockOnSmallScreens": {
               "t": "Automaatne dokkimine väikestel ekraanidel",
@@ -12373,6 +12478,16 @@
               "src": "machine",
               "h": "3407c03de39e"
             },
+            "startsWith": {
+              "t": "algab",
+              "src": "machine",
+              "h": "2e2ec9b5dcd7"
+            },
+            "endsWith": {
+              "t": "lõpeb",
+              "src": "machine",
+              "h": "8cfa56f5b15a"
+            },
             "contains": {
               "t": "sisaldab",
               "src": "machine",
@@ -12446,14 +12561,14 @@
           }
         },
         "fi": {
-          "file": "eb458dbda4d9",
+          "file": "a607fc635668",
           "counts": {
-            "esri": 59,
-            "esri-check": 1,
+            "esri": 56,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -12708,6 +12823,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Paikka",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Jos hakuruutu ilmestyy",
               "src": "machine",
@@ -12942,6 +13062,11 @@
               "t": "Sijaintityyppi",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Katu",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Katto",
@@ -13341,14 +13466,14 @@
           }
         },
         "fr": {
-          "file": "ba41f3ce6a12",
+          "file": "1abc3caf69fa",
           "counts": {
-            "esri": 53,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 5,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -13628,6 +13753,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Placement",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Où apparaît la boîte de recherche",
               "src": "machine",
@@ -13862,6 +13992,11 @@
               "t": "Type de localisation",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Rue",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Toit",
@@ -14261,14 +14396,14 @@
           }
         },
         "he": {
-          "file": "2f2d51c75893",
+          "file": "0d41ca62040e",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -14533,6 +14668,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "מקום",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "היכן מופיעה תיבת החיפוש",
               "src": "machine",
@@ -14767,6 +14907,11 @@
               "t": "סוג מיקום",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "רחוב Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "גג",
@@ -15166,14 +15311,14 @@
           }
         },
         "hr": {
-          "file": "68ab3dc26f39",
+          "file": "f0a84c2c8d73",
           "counts": {
-            "esri": 58,
+            "esri": 56,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 175,
+            "machine": 177,
             "stale": 0,
             "missing": 1
           },
@@ -15428,6 +15573,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Mjesto",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Gdje se pojavljuje okvir za pretraživanje",
               "src": "machine",
@@ -15657,6 +15807,11 @@
               "t": "Vrsta lokacije",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Krov",
@@ -16058,12 +16213,12 @@
         "hu": {
           "file": "545c24c7acb9",
           "counts": {
-            "esri": 59,
+            "esri": 57,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -16318,6 +16473,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Elhelyezés",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Ahol a keresődoboz megjelenik",
               "src": "machine",
@@ -16552,6 +16712,11 @@
               "t": "Helyszín típusa",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Utca",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Tető",
@@ -16953,12 +17118,12 @@
         "id": {
           "file": "be5a0964ad8b",
           "counts": {
-            "esri": 55,
-            "esri-check": 1,
+            "esri": 52,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 180,
+            "machine": 182,
             "stale": 0,
             "missing": 0
           },
@@ -17218,6 +17383,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Penempatan",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Dimana kotak pencarian muncul",
               "src": "machine",
@@ -17467,6 +17637,11 @@
               "t": "Baku",
               "src": "machine",
               "h": "808d7dca8a74"
+            },
+            "street": {
+              "t": "Jalan",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Atap",
@@ -17866,14 +18041,14 @@
           }
         },
         "it": {
-          "file": "b3b196c236f4",
+          "file": "d4bb2cc082b9",
           "counts": {
-            "esri": 56,
-            "esri-check": 4,
+            "esri": 55,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -18128,6 +18303,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Luogo",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Dove appare la casella di ricerca",
               "src": "machine",
@@ -18362,6 +18542,11 @@
               "t": "Tipo di posizione",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Tetto",
@@ -18761,14 +18946,14 @@
           }
         },
         "ja": {
-          "file": "825cad800af4",
+          "file": "ea88ac85ff9e",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -19033,6 +19218,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "開催場所",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "検索ボックスが表示される場所",
               "src": "machine",
@@ -19267,6 +19457,11 @@
               "t": "所在地のタイプ",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "ストリート",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "ルーフトップ",
@@ -19666,14 +19861,14 @@
           }
         },
         "ko": {
-          "file": "4bfb27687340",
+          "file": "4a3d522bb785",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -19938,6 +20133,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "회사연혁",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "검색 상자가 나타나는 곳",
               "src": "machine",
@@ -20172,6 +20372,11 @@
               "t": "위치 유형",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "로드 중 ...",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "루프탑",
@@ -20573,12 +20778,12 @@
         "lt": {
           "file": "6aad5a093c17",
           "counts": {
-            "esri": 58,
-            "esri-check": 2,
+            "esri": 57,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -20833,6 +21038,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Vieta",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kur rodomas paieškos langelis",
               "src": "machine",
@@ -21067,6 +21277,11 @@
               "t": "Vietos tipas",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Gatvė",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Stogas",
@@ -21468,12 +21683,12 @@
         "lv": {
           "file": "c20446a4f8cd",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -21728,6 +21943,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Novietojums",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kur parādās meklēšanas lodziņš",
               "src": "machine",
@@ -21962,6 +22182,11 @@
               "t": "Vietas tips",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Iela",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Jumta virsa",
@@ -22361,14 +22586,14 @@
           }
         },
         "no": {
-          "file": "81ed5297d7b0",
+          "file": "af223769b194",
           "counts": {
-            "esri": 55,
+            "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 178,
+            "machine": 180,
             "stale": 0,
             "missing": 0
           },
@@ -22623,6 +22848,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Sted",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Hvor søkeboksen vises",
               "src": "machine",
@@ -22862,6 +23092,11 @@
               "t": "Plasseringstype",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Taktopp",
@@ -23268,12 +23503,12 @@
         "nl": {
           "file": "0cbab7344db2",
           "counts": {
-            "esri": 52,
+            "esri": 51,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 181,
+            "machine": 182,
             "stale": 0,
             "missing": 0
           },
@@ -23537,6 +23772,11 @@
               "t": "Open popup bij resultaat selecteren",
               "src": "machine",
               "h": "b60e03be0826"
+            },
+            "placement": {
+              "t": "Plaatsing",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
             },
             "whereTheSearchBoxAppears": {
               "t": "Waar het zoekvak verschijnt",
@@ -24186,14 +24426,14 @@
           }
         },
         "pl": {
-          "file": "193453dfd6c1",
+          "file": "819182902229",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -24448,6 +24688,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Umieszczenie",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Gdzie pojawia się pole wyszukiwania",
               "src": "machine",
@@ -24682,6 +24927,11 @@
               "t": "Typ lokalizacji",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Dachówka",
@@ -25081,14 +25331,14 @@
           }
         },
         "pt-br": {
-          "file": "7e225caf68b4",
+          "file": "01fcb98acb3a",
           "counts": {
-            "esri": 55,
+            "esri": 53,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -25348,6 +25598,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Colocação",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Onde a caixa de busca aparece",
               "src": "machine",
@@ -25582,6 +25837,11 @@
               "t": "Tipo de localização",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Rua.",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Telhado",
@@ -25983,12 +26243,12 @@
         "pt-pt": {
           "file": "5a7b1a082683",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -26248,6 +26508,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Colocação",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Onde aparece a caixa de pesquisa",
               "src": "machine",
@@ -26482,6 +26747,11 @@
               "t": "Tipo de localização",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Rua",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Telhado",
@@ -26881,14 +27151,14 @@
           }
         },
         "ro": {
-          "file": "d1b844f2c6ec",
+          "file": "86ec10fddbdf",
           "counts": {
-            "esri": 56,
+            "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 177,
+            "machine": 180,
             "stale": 0,
             "missing": 0
           },
@@ -27148,6 +27418,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Plasament",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Unde apare caseta de căutare",
               "src": "machine",
@@ -27273,6 +27548,11 @@
               "src": "machine",
               "h": "88f6949aa97e"
             },
+            "collapseAll": {
+              "t": "Se prăbuşeşte toate",
+              "src": "machine",
+              "h": "ec898362fe95"
+            },
             "geocode": {
               "t": "Geocod",
               "src": "machine",
@@ -27382,6 +27662,11 @@
               "t": "Tipul locației",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Strada",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Acoperiș",
@@ -27783,12 +28068,12 @@
         "ru": {
           "file": "d65a6a539845",
           "counts": {
-            "esri": 54,
-            "esri-check": 5,
+            "esri": 53,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -28043,6 +28328,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Размещение",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Где появляется окно поиска",
               "src": "machine",
@@ -28282,6 +28572,11 @@
               "t": "Тип расположения",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Улица",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "крыша",
@@ -28681,14 +28976,14 @@
           }
         },
         "sk": {
-          "file": "24751e531445",
+          "file": "0c5d78402b11",
           "counts": {
-            "esri": 56,
-            "esri-check": 4,
+            "esri": 53,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -28943,6 +29238,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Umiestnenie",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kde sa objaví vyhľadávací rámček",
               "src": "machine",
@@ -29177,6 +29477,11 @@
               "t": "Typ miesta",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Strecha",
@@ -29578,12 +29883,12 @@
         "sl": {
           "file": "e13b51f31050",
           "counts": {
-            "esri": 59,
+            "esri": 57,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -29838,6 +30143,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Postavitev",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Kjer se pojavi iskalno polje",
               "src": "machine",
@@ -30072,6 +30382,11 @@
               "t": "Vrsta lokacije",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Streha",
@@ -30471,14 +30786,14 @@
           }
         },
         "sr": {
-          "file": "e070e02e2a4a",
+          "file": "ad003128eece",
           "counts": {
-            "esri": 58,
+            "esri": 56,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -30733,6 +31048,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Nameštaj",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Gde se pojavljuje okvir za pretragu",
               "src": "machine",
@@ -30967,6 +31287,11 @@
               "t": "Tip lokacije",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Ulica.",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Krov na krovu",
@@ -31366,14 +31691,14 @@
           }
         },
         "sv": {
-          "file": "b209c12d9e7b",
+          "file": "f621f97bb5e7",
           "counts": {
-            "esri": 56,
+            "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 178,
+            "machine": 180,
             "stale": 0,
             "missing": 0
           },
@@ -31628,6 +31953,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Placering",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Där sökrutan visas",
               "src": "machine",
@@ -31867,6 +32197,11 @@
               "t": "Platstyp",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Street Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Rooftop",
@@ -32271,14 +32606,14 @@
           }
         },
         "th": {
-          "file": "b1aedb39d4ff",
+          "file": "33a441efec99",
           "counts": {
-            "esri": 53,
+            "esri": 51,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 4,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -32553,6 +32888,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "ตําแหน่ง",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "ที่กล่องการค้นหาปรากฏ",
               "src": "machine",
@@ -32787,6 +33127,11 @@
               "t": "ชนิดที่อยู่",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "ถนน",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "ด้านบน",
@@ -33186,14 +33531,14 @@
           }
         },
         "tr": {
-          "file": "8962634dbbfb",
+          "file": "3285ea7ec473",
           "counts": {
-            "esri": 55,
+            "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 177,
+            "machine": 179,
             "stale": 0,
             "missing": 0
           },
@@ -33458,6 +33803,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Placement",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Arama kutusu nerede görünür",
               "src": "machine",
@@ -33692,6 +34042,11 @@
               "t": "Konum type",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Street Street",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Rooftop",
@@ -34091,14 +34446,14 @@
           }
         },
         "zh-cn": {
-          "file": "b22fe6fa0c78",
+          "file": "b8bad8bc52a5",
           "counts": {
-            "esri": 54,
-            "esri-check": 4,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -34363,6 +34718,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "职位安排",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "搜索框出现的地方",
               "src": "machine",
@@ -34597,6 +34957,11 @@
               "t": "地点类型",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "屋顶",
@@ -34996,14 +35361,14 @@
           }
         },
         "uk": {
-          "file": "dc6693194d28",
+          "file": "0df9e453d34d",
           "counts": {
-            "esri": 58,
+            "esri": 56,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -35258,6 +35623,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Місце",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Де з'являється вікно пошуку",
               "src": "machine",
@@ -35492,6 +35862,11 @@
               "t": "Тип розташування",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Вулиця",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Стенд",
@@ -35891,14 +36266,14 @@
           }
         },
         "vi": {
-          "file": "b682fe15ee04",
+          "file": "a7c2d055b3af",
           "counts": {
-            "esri": 57,
+            "esri": 55,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -36153,6 +36528,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "Đặt & chỗ",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "Nơi mà hộp tìm kiếm xuất hiện",
               "src": "machine",
@@ -36387,6 +36767,11 @@
               "t": "Kiểu vị trí",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "Phố",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "Mái nhà",
@@ -36786,14 +37171,14 @@
           }
         },
         "zh-hk": {
-          "file": "4b42c945b322",
+          "file": "180f3d0621d5",
           "counts": {
-            "esri": 56,
-            "esri-check": 2,
+            "esri": 55,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -37058,6 +37443,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "位置",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "搜索框出現的地方",
               "src": "machine",
@@ -37292,6 +37682,11 @@
               "t": "位置型態",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "屋顶",
@@ -37691,14 +38086,14 @@
           }
         },
         "zh-tw": {
-          "file": "4b42c945b322",
+          "file": "180f3d0621d5",
           "counts": {
-            "esri": 56,
-            "esri-check": 2,
+            "esri": 55,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 176,
+            "machine": 178,
             "stale": 0,
             "missing": 0
           },
@@ -37963,6 +38358,11 @@
               "src": "machine",
               "h": "b60e03be0826"
             },
+            "placement": {
+              "t": "位置",
+              "src": "machine",
+              "h": "ab89d05c4b9c"
+            },
             "whereTheSearchBoxAppears": {
               "t": "搜索框出現的地方",
               "src": "machine",
@@ -38197,6 +38597,11 @@
               "t": "位置型態",
               "src": "machine",
               "h": "8bab2712e213"
+            },
+            "street": {
+              "t": "街道",
+              "src": "machine",
+              "h": "b45410999343"
             },
             "rooftop": {
               "t": "屋顶",

@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "Animoi zoomaus",
         animationDurationMs: "Animaatioaika (ms)",
         openPopupOnResultSelect: "Avaa ponnahdusikkuna tulosvalinnassa",
-        placement: "Sijoittaminen",
+        placement: "Paikka",
         whereTheSearchBoxAppears: "Jos hakuruutu ilmestyy",
         inTheWidgetWherePlaced: "Vuonna widget (jos sijoitettu)",
         dockedOnTheMap: "Telakoitu kartalle",

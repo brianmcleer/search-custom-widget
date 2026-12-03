@@ -84,7 +84,7 @@ System.register([], function (e) {
         animateTheZoom: "Animer le zoom",
         animationDurationMs: "Durée de l'animation (ms)",
         openPopupOnResultSelect: "Ouvrir le popup sur la sélection des résultats",
-        placement: "Position",
+        placement: "Placement",
         whereTheSearchBoxAppears: "Où apparaît la boîte de recherche",
         inTheWidgetWherePlaced: "Dans le widget (s'il est placé)",
         dockedOnTheMap: "Accosté sur la carte",
