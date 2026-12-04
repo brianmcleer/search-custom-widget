@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "ล้างประวัติการค้นหาล่าสุด",
         uiClearRecentSearches: "ล้างการค้นหาเมื่อเร็ว ๆ นี้",
         openLink: "เปิดลิงก์",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "ไม่มีแผนที่เชื่อมโยง เปิดการตั้งค่าวิดเจ็ตนี้ และเลือกแผนที่ของคุณภายใต้ “วิดเจ็ต Map\".",
         customSearchIsTurnedOffIn: "การค้นหาที่กําหนดเองถูกปิดในการตั้งค่า",
         location: "{LOCATION}",

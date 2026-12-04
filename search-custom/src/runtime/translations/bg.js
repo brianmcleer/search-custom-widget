@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Изчистване на скорошна история на търсенето",
         uiClearRecentSearches: "Изчистване на последните търсения",
         openLink: "Отваряне на връзка",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Няма карта свързана. Отворете този джаджа настройките и изберете вашата карта под год.",
         customSearchIsTurnedOffIn: "Потребителското търсене е изключено в настройките.",
         location: "{LOCATION}",

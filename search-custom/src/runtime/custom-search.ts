@@ -22,6 +22,30 @@ import { __locale, __t, __tc } from './i18n-t'
 const escapeArcade = (s: string): string =>
   String(s).replace(/\\/g, '\\\\').replace(/"/g, '\\"')
 
+/** Escape a value for an HTML attribute (href, aria-label) in popup markup. */
+const escapeAttr = (s: any): string =>
+  String(s ?? '').replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+/** Escape data (field values, aliases, result names) for popup HTML text. */
+const escapeHtml = (s: any): string =>
+  String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+
+/** Only web, mail and phone links (or relative paths) become an href; anything else is inert. */
+const safeHref = (href: any): string => {
+  const h = String(href ?? '').trim()
+  if (/^(https?:|mailto:|tel:)/i.test(h)) return h
+  if (/^[a-z][a-z0-9+.-]*:/i.test(h)) return '#'
+  return h
+}
+
+/** The translated "{label}, opens in a new tab" split around the label, so any word order works. */
+const newTabParts = (): [string, string] => {
+  const marker = '\u0001'
+  const full = __t("opensInNewTab", { label: marker })
+  const at = full.indexOf(marker)
+  return at === -1 ? ['', ' ' + full] : [full.slice(0, at), full.slice(at + marker.length)]
+}
+
 /**
  * Replace message tokens.
  *   {result}     -> the result/address name
@@ -30,14 +54,17 @@ const escapeArcade = (s: string): string =>
 export const applyTokens = (
   template: string,
   resultName: string,
-  attributes: Record<string, any> = {}
+  attributes: Record<string, any> = {},
+  escapeValues = false
 ): string => {
   if (!template) return ''
+  // The template is author-written (may hold HTML); only the values filled in are data.
+  const fill = (v: any): string => (escapeValues ? escapeHtml(v) : String(v))
   return template
-    .replace(/\{result\}/g, resultName ?? '')
+    .replace(/\{result\}/g, () => fill(resultName ?? ''))
     .replace(/\{field:([^}]+)\}/g, (_m, name) => {
       const v = attributes?.[name]
-      return v === null || v === undefined ? '' : String(v)
+      return v === null || v === undefined ? '' : fill(v)
     })
 }
 
@@ -71,9 +98,9 @@ export const formatUrlValueJS = (
   const rule = rules.find(r => matches(lower, r))
   const href = rule && rule.baseUrl ? `${rule.baseUrl}${value}` : value
   const text = (rule && rule.linkText) || __t("openLink")
-  const aria = `${label}, opens in a new tab`
-  return `<div style="margin:0;padding:0;line-height:1.2;"><b>${label}:</b> ` +
-    `<a target="_blank" rel="noopener noreferrer" aria-label="${aria}" href="${href}">${text}</a></div>`
+  const aria = __t("opensInNewTab", { label })
+  return `<div style="margin:0;padding:0;line-height:1.2;"><b>${escapeHtml(label)}:</b> ` +
+    `<a target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(aria)}" href="${escapeAttr(safeHref(href))}">${escapeHtml(text)}</a></div>`
 }
 
 // ---------------------------------------------------------------------------
@@ -94,6 +121,12 @@ export const buildArcadeExpression = (config: CustomSearchConfig): string => {
     .join(', ')
 
   const rules = config.urlRules || []
+  // Translated at build time, split around {label} so Arcade can place the field
+  // label wherever the language puts it. Escaped for a single-quoted HTML attribute.
+  const [ntPre, ntPost] = newTabParts()
+  const newTabPrefix = escapeArcade(escapeAttr(ntPre))
+  const newTabSuffix = escapeArcade(escapeAttr(ntPost))
+  const defaultLinkText = escapeArcade(escapeHtml(__t("openLink")))
 
   // isURLValue() body
   const isUrlChecks = rules.map(r => {
@@ -108,11 +141,11 @@ export const buildArcadeExpression = (config: CustomSearchConfig): string => {
   const formatChecks = rules.map(r => {
     const p = escapeArcade(r.pattern.toLowerCase())
     const n = r.pattern.length
-    const text = escapeArcade(__tc(r.linkText, "openLink"))
+    const text = escapeArcade(escapeHtml(__tc(r.linkText, "openLink")))
     const href = r.baseUrl
       ? `"${escapeArcade(r.baseUrl)}" + valText`
       : 'valText'
-    const ret = `return "<b>" + urlLabel + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='" + urlLabel + ", opens in a new tab' href='" + ${href} + "'>${text}</a><br/>";`
+    const ret = `return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}" + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(${href}) + "'>${text}</a><br/>";`
     if (r.matchType === 'startsWith') return `if (Left(lowerValue, ${n}) == "${p}") { ${ret} }`
     if (r.matchType === 'endsWith') return `if (Right(lowerValue, ${n}) == "${p}") { ${ret} }`
     return `if (Find("${p}", lowerValue) != -1) { ${ret} }`
@@ -122,11 +155,19 @@ export const buildArcadeExpression = (config: CustomSearchConfig): string => {
 var content = "";
 var seenUrls = {};
 
+// Field values and aliases are data: escape them before they go into popup HTML.
+function escHtml(v) {
+    return Replace(Replace(Replace(Text(v), "&", "&amp;"), "<", "&lt;"), ">", "&gt;");
+}
+function escAttr(v) {
+    return Replace(Replace(escHtml(v), '"', "&quot;"), "'", "&#39;");
+}
+
 function formatURL(urlLabel, urlValue) {
     var valText = Text(urlValue);
     var lowerValue = Lower(valText);
     ${formatChecks ? formatChecks + '\n    else ' : ''}{
-        return "<b>" + urlLabel + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='" + urlLabel + ", opens in a new tab' href='" + valText + "'>Open link</a><br/>";
+        return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}" + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(valText) + "'>${defaultLinkText}</a><br/>";
     }
 }
 
@@ -191,12 +232,12 @@ for (var i = 0; i < Count(fieldsArray); i++) {
                 seenUrls[valKey] = true;
             }
         } else if (fldType == "esriFieldTypeDate") {
-            content += "<b>" + fldAlias + ":</b> " + formatDate(fldValue) + "<br/>";
+            content += "<b>" + escHtml(fldAlias) + ":</b> " + escHtml(formatDate(fldValue)) + "<br/>";
         } else if (HasKey(fld, "domain") && fld["domain"] != null) {
             var domDesc = getDomainDesc(fld, fldValue);
-            content += "<b>" + fldAlias + ":</b> " + Text(domDesc) + "<br/>";
+            content += "<b>" + escHtml(fldAlias) + ":</b> " + escHtml(domDesc) + "<br/>";
         } else {
-            content += "<b>" + fldAlias + ":</b> " + Text(fldValue) + "<br/>";
+            content += "<b>" + escHtml(fldAlias) + ":</b> " + escHtml(fldValue) + "<br/>";
         }
     }
 }
@@ -221,21 +262,21 @@ const buildInOutHtml = (
   rules: UrlRule[]
 ): string => {
   if (matchedAttrs) {
-    const msg = applyTokens(rule.insideMessage || '', resultName, matchedAttrs)
+    const msg = applyTokens(rule.insideMessage || '', resultName, matchedAttrs, true)
     let html = `<div style="margin:0;padding:0;line-height:1.3;"><b>${msg}</b></div>`
     for (const line of rule.staticLines || []) {
       if (line.isLink) {
         const href = line.href || line.value
-        const aria = `${line.label}, opens in a new tab`
+        const aria = __t("opensInNewTab", { label: line.label })
         html += `<div style="margin:0;padding:0;line-height:1.2;"><b>${line.label}:</b> ` +
-          `<a target="_blank" rel="noopener noreferrer" aria-label="${aria}" href="${href}">${line.value}</a></div>`
+          `<a target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(aria)}" href="${escapeAttr(safeHref(href))}">${line.value}</a></div>`
       } else {
         html += `<div style="margin:0;padding:0;line-height:1.2;"><b>${line.label}:</b> ${line.value}</div>`
       }
     }
     return html
   }
-  const out = applyTokens(rule.outsideMessage || '', resultName, {})
+  const out = applyTokens(rule.outsideMessage || '', resultName, {}, true)
   return `<div style="margin:0;padding:0;line-height:1.3;"><b>${out}</b></div>`
 }
 
@@ -268,6 +309,7 @@ const buildFieldListHtml = (
     const fieldDef = (layerFields || []).find(f => f.name === item.name)
     const name = item.name
     const upper = name.toUpperCase()
+    // Queried and matched by field name; the alias is only what is shown.
     const alias = item.label || fieldDef?.alias || name
     const val = attrs[name]
 
@@ -283,12 +325,12 @@ const buildFieldListHtml = (
         seenUrls[valStr] = true
       }
     } else if ((rule.applyDateFormatting ?? true) && fieldDef?.type === 'date') {
-      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${alias}:</b> ${formatDateJS(val)}</div>`
+      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${escapeHtml(alias)}:</b> ${escapeHtml(formatDateJS(val))}</div>`
     } else if ((rule.applyCodedValues ?? true) && fieldDef?.domain?.type === 'coded-value') {
       const coded = fieldDef.domain.codedValues.find((cv: any) => cv.code === val)
-      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${alias}:</b> ${coded ? coded.name : val}</div>`
+      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${escapeHtml(alias)}:</b> ${escapeHtml(coded ? coded.name : val)}</div>`
     } else {
-      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${alias}:</b> ${val}</div>`
+      body += `<div style="margin:0;padding:0;line-height:1.2;"><b>${escapeHtml(alias)}:</b> ${escapeHtml(val)}</div>`
     }
   }
 

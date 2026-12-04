@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Ha fallat l' exportació: {value1}",
         importFailedValue1: "Ha fallat la importació: {value1}",
         exportFailed: "Error en exportar:",
-        importFailed: "Ha fallat la importació:"
+        importFailed: "Ha fallat la importació:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Capa",
+        openLink: "Obre l' enllaç",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

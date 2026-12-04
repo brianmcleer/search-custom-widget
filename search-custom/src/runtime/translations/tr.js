@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Clear son arama tarihi",
         uiClearRecentSearches: "Clear Son aramalar",
         openLink: "Açık bağlantı",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Hiçbir harita bağlantılı değildir. Bu widget'ın ayarları açın ve haritanızı “Map widget” altında seçin.",
         customSearchIsTurnedOffIn: "Özel arama ayarlarda kapalıdır.",
         location: "{LOCATION}",

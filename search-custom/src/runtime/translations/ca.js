@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Neteja l' historial de cerca recent",
         uiClearRecentSearches: "Neteja les cerques recents",
         openLink: "Obre l' enllaç",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "No hi ha cap mapa enllaçat. Obre aquest arranjament de l' estri 2001- Settings i escolliu el mapa sota l' estri DOCTYPEMap.",
         customSearchIsTurnedOffIn: "S' ha apagat la cerca a mida.",
         location: "{LOCATION}",

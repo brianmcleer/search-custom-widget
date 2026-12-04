@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Eksport nurjus: {value1}",
         importFailedValue1: "Import nurjus: {value1}",
         exportFailed: "Eksport nurjus:",
-        importFailed: "Import nurjus:"
+        importFailed: "Import nurjus:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Kiht",
+        openLink: "Ava link",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

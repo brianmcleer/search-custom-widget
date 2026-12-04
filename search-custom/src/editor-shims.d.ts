@@ -8,13 +8,6 @@
 // the widget imports is declared here as `any`; the classes are declared as
 // classes so they work as both a value and a type. See WIDGETHANDOFF 12.3.
 
-declare module 'esri/widgets/Search' {
-  export default class Search {
-    constructor(properties?: any)
-    [key: string]: any
-  }
-}
-
 declare module 'esri/layers/FeatureLayer' {
   export default class FeatureLayer {
     constructor(properties?: any)
@@ -37,5 +30,7 @@ declare module 'esri/core/reactiveUtils' {
 }
 
 // Stylesheet side-effect imports (widget.scss). Editor-only.
+// Side-effect import that registers <arcgis-search> from EB's shared bundle (1.22.0+).
+declare module 'arcgis-map-components'
 declare module '*.scss'
 declare module '*.css'

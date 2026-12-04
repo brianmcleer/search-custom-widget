@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Išvalyti naujausią paieškos istoriją",
         uiClearRecentSearches: "Išvalyti naujausias paieškas",
         openLink: "Atvira nuoroda",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Nesusietas žemėlapis. Atidarykite šio valdiklio nustatymus ir pasirinkite žemėlapį skiltyje \"Žemėlapio valdiklis\".",
         customSearchIsTurnedOffIn: "Pasirinktinė paieška išjungta nustatymuose.",
         location: "{LOCATION}",

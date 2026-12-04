@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "تاريخ البحث الأخير",
         uiClearRecentSearches: "عمليات تفتيش حديثة واضحة",
         openLink: "وصلة مفتوحة",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "لا توجد خريطة مرتبطة افتحوا هذه اللوحات واختاروا خرائطكم تحت عنوان \" ماب ويدغي \" .",
         customSearchIsTurnedOffIn: "التفتيش العرفي يُطفَل في البيئات",
         location: "{LOCATION}",

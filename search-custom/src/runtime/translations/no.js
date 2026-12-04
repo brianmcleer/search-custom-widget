@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Tøm søkehistorikken",
         uiClearRecentSearches: "Fjern siste søk",
         openLink: "Åpne lenke",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Ingen kart knyttet. Åpne denne widgetens innstillinger og velg kartet ditt under \\\"Map widget\\\".",
         customSearchIsTurnedOffIn: "Egendefinert søk er slått av i innstillinger.",
         location: "{LOCATION}",

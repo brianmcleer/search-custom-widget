@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Ryd nyere søgningshistorik",
         uiClearRecentSearches: "Ryd nylige søgninger",
         openLink: "Åbn link",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Intet kort. Åbn denne kontrol indstillinger og vælg dit kort under \"Kort kontrol\".",
         customSearchIsTurnedOffIn: "Brugerdefineret søgning er slået fra i indstillinger.",
         location: "{LOCATION}",

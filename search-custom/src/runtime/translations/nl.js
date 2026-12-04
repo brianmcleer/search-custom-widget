@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Recente zoekgeschiedenis wissen",
         uiClearRecentSearches: "Recente zoekopdrachten wissen",
         openLink: "Verwijzing openen",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Geen kaart gekoppeld. Open dit widget-instellingen en kies uw kaart onder de map widget.",
         customSearchIsTurnedOffIn: "Aangepast zoeken is uitgeschakeld in instellingen.",
         location: "{LOCATION}",

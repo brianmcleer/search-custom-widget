@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "匯出失敗 : {value1}",
         importFailedValue1: "匯入失敗 : {value1}",
         exportFailed: "匯出失敗:",
-        importFailed: "匯入失敗 :"
+        importFailed: "匯入失敗 :",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "圖層",
+        openLink: "開啟連結",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

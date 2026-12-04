@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Počisti nedavno zgodovino iskanja",
         uiClearRecentSearches: "Počisti nedavna iskanja",
         openLink: "Odpri povezavo",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Ni povezave z zemljevidom. Odprite nastavitve tega gradnika in izberite zemljevid pod “Map widget”.",
         customSearchIsTurnedOffIn: "Iskanje po meri je v nastavitvah izključeno.",
         location: "{LOCATION}",

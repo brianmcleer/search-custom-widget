@@ -234,5 +234,14 @@ export default {
   exportFailedValue1: 'Export failed: {value1}',
   importFailedValue1: 'Import failed: {value1}',
   exportFailed: 'Export failed:',
-  importFailed: 'Import failed:'
+  importFailed: 'Import failed:',
+  defaultAllPlaceholder: 'Search for an address',
+  defaultLocatorName: 'Locator',
+  defaultLayerName: 'Layer',
+  openLink: 'Open link',
+  noConfigurationFound: 'No configuration found.',
+  xmlEmpty: 'Empty XML.',
+  xmlNoParser: 'No XML parser available in this environment.',
+  xmlMalformed: 'Malformed XML. It could not be read.',
+  xmlWrongRoot: 'Not a Search (Custom) config file. Expected a {root} root element.'
 }

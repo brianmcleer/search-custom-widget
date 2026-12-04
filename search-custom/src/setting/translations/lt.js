@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Eksportuoti nepavyko: {value1}",
         importFailedValue1: "Importuoti nepavyko: {value1}",
         exportFailed: "Eksportuoti nepavyko:",
-        importFailed: "Importuoti nepavyko:"
+        importFailed: "Importuoti nepavyko:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Sluoksnis",
+        openLink: "Atvira nuoroda",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

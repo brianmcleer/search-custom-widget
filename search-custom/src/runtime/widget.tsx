@@ -109,6 +109,10 @@ const SEARCH_SHADOW_CSS = `
 :host(.sc-in-widget.bar-soft) .form { border-radius: var(--r) !important; overflow: hidden !important; }
 :host(.sc-in-widget.bar-soft) .form { border: 1px solid transparent !important; background: #eef1f4 !important; }
 :host(.sc-in-widget.bar-soft) .form:focus-within { background: #ffffff !important; box-shadow: 0 0 0 2px var(--sc-accent) !important; }
+
+@media (prefers-reduced-motion: reduce) {
+  :host(.sc-in-widget) .form { transition: none !important; }
+}
 `
 
 // Adds SEARCH_SHADOW_CSS to the component's shadow root. Best-effort: with no
@@ -140,9 +144,10 @@ const setSearchBarClass = (el: any, barStyle: string, inWidget: boolean): void =
 }
 
 // Takes the element off the map / out of the widget and destroys it.
+// el.remove() covers the <arcgis-map> slot path; view.ui.remove covers the fallback.
 const disposeSearchElement = (el: any, view: any, dockOnMap: boolean): void => {
     if (!el) return
-    try { if (dockOnMap) view?.ui?.remove(el) } catch { /* noop */ }
+    try { if (dockOnMap && el.__scDockedViaUi) view?.ui?.remove(el) } catch { /* noop */ }
     // destroy() returns a promise on the component
     try { Promise.resolve(el.destroy && el.destroy()).catch((): void => undefined) } catch { /* noop */ }
     try { el.remove() } catch { /* noop */ }
@@ -156,7 +161,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     const searchWidgetRef = useRef<any>(null)
     const searchContainerRef = useRef<HTMLDivElement | null>(null)
     const [jimuMapView, setJimuMapView] = useState<JimuMapView | null>(null)
-    const [statusMsg, setStatusMsg] = useState<string>('Initializing…')
+    const [statusMsg, setStatusMsg] = useState<string>(__t("initializing"))
     const [history, setHistory] = useState<string[]>([])
     const [showHistory, setShowHistory] = useState(false)
     const [dsReadyTick, setDsReadyTick] = useState(0)
@@ -170,6 +175,20 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     const navRef = useRef<any>({})
     const histCfgRef = useRef<any>({})
     const beaconRef = useRef<BeaconHandle | null>(null)
+    // Spatial lookup in flight; aborted when a new result is selected or the search is rebuilt/unmounted.
+    const lookupAbortRef = useRef<AbortController | null>(null)
+    // Map move in flight; aborted when a new one starts or the search is rebuilt/unmounted.
+    const goToAbortRef = useRef<AbortController | null>(null)
+    const goToCancellable = (v: any, target: any, opts: any): Promise<any> => {
+        try { goToAbortRef.current?.abort() } catch { /* noop */ }
+        const ctrl = new AbortController()
+        goToAbortRef.current = ctrl
+        try {
+            return Promise.resolve(v.goTo(target, { ...(opts || {}), signal: ctrl.signal })).catch((e: any) => {
+                if (e?.name !== 'AbortError' && !ctrl.signal.aborted) console.error('[Search Custom] goTo failed:', e)
+            })
+        } catch (e) { console.error('[Search Custom] goTo failed:', e); return Promise.resolve() }
+    }
 
     useEffect(() => { beaconRef.current = beacon.init(props) }, [])
 
@@ -330,6 +349,9 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         }
 
         let cancelled = false
+        // Undo steps for anything this build changed outside the widget (shared popup
+        // options, web map layer popups). Run in reverse on rebuild and unmount.
+        const restores: Array<() => void> = []
 
         const attach = async () => {
             if (cancelled || !searchContainerRef.current) return
@@ -354,6 +376,18 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     try {
                         const po: any = custom.popupOptions
                         const popup: any = popupTarget
+                        // Save the map's own popup settings so they come back on rebuild/unmount.
+                        const prev: { [k: string]: any } = {}
+                        for (const k of ['dockEnabled', 'dockOptions', 'collapseEnabled', 'highlightEnabled', 'autoOpenEnabled', 'maxInlineActions', 'visibleElements']) {
+                            const v = popup[k]
+                            prev[k] = (v && typeof v === 'object') ? { ...v } : v
+                        }
+                        restores.push(() => {
+                            for (const k of Object.keys(prev)) {
+                                if (prev[k] === undefined) continue
+                                try { popup[k] = prev[k] } catch { /* noop */ }
+                            }
+                        })
                         if (po.dockEnabled != null) popup.dockEnabled = po.dockEnabled
                         popup.dockOptions = {
                             ...(popup.dockOptions || {}),
@@ -404,6 +438,18 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     ...(template ? { popupTemplate: template } : {})
                 })
 
+                // A web map layer is shared with the rest of the app: remember its popup
+                // state before changing it so the rebuild/unmount puts it back.
+                const rememberLayerPopup = (lyr: any): void => {
+                    if (!lyr || lyr.__scPopupSaved) return
+                    const saved = { popupEnabled: lyr.popupEnabled, popupTemplate: lyr.popupTemplate }
+                    lyr.__scPopupSaved = true
+                    restores.push(() => {
+                        try { lyr.popupTemplate = saved.popupTemplate; lyr.popupEnabled = saved.popupEnabled } catch { /* noop */ }
+                        try { delete lyr.__scPopupSaved } catch { /* noop */ }
+                    })
+                }
+
                 const buildLayerForSource = (s: CustomSearchSource): FeatureLayer | null => {
                     let template: any = null
                     if (popupMode === CustomPopupMode.LayerTemplate) {
@@ -421,6 +467,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                             // Inherit mode: use the web map's own layer instance so its
                             // configured popupTemplate comes along untouched.
                             if (inheritWebMap && ds.layer) {
+                                rememberLayerPopup(ds.layer)
                                 ds.layer.popupEnabled = true
                                 return ds.layer
                             }
@@ -428,6 +475,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                             if (url) return layerFromUrl(url, template)
                             if (ds.layer) {
                                 const lyr = ds.layer
+                                if (template || inheritWebMap) rememberLayerPopup(lyr)
                                 if (template) { lyr.popupTemplate = template; lyr.popupEnabled = true }
                                 else if (inheritWebMap) { lyr.popupEnabled = true }
                                 return lyr
@@ -549,7 +597,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         // In fit-to-extent mode let the search-complete handler do the work
                         // (it has the result geometry); just suppress the default jump here.
                         if (n.fitToExtent) return
-                        v.goTo(goToParams.target, n.zoomGoToOpts)
+                        return goToCancellable(v, goToParams.target, n.zoomGoToOpts)
                     }
                 }
 
@@ -569,7 +617,21 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 }
 
                 if (dockOnMap) {
-                    try { view.ui.add(searchWidget, custom.mapPosition || 'top-left') } catch (e) { console.error('[Search Custom] view.ui.add failed:', e) }
+                    // EB 1.22: dock inside <arcgis-map> through its corner slot (no slot =
+                    // manual, positioned by CSS). view.ui only when there is no map component.
+                    const position = custom.mapPosition || 'top-left'
+                    let docked = false
+                    if (mapComponent && typeof mapComponent.appendChild === 'function') {
+                        try {
+                            searchWidget.referenceElement = mapComponent
+                            if (position !== 'manual') searchWidget.slot = position
+                            mapComponent.appendChild(searchWidget)
+                            docked = true
+                        } catch (e) { console.error('[Search Custom] Could not dock in the map component; using view.ui:', e) }
+                    }
+                    if (!docked) {
+                        try { view.ui.add(searchWidget, position); searchWidget.__scDockedViaUi = true } catch (e) { console.error('[Search Custom] view.ui.add failed:', e) }
+                    }
                 } else {
                     setSearchBarClass(searchWidget, custom.barStyle as any, true)
                     searchContainerRef.current.appendChild(searchWidget)
@@ -620,10 +682,10 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         if (n.fitToExtent) {
                             const ext = geom.extent || firstResult?.extent
                             if (ext && typeof ext.expand === 'function') {
-                                view.goTo(ext.expand(1.1), n.zoomGoToOpts)
+                                goToCancellable(view, ext.expand(1.1), n.zoomGoToOpts)
                                 return
                             }
-                            if (ext) { view.goTo(ext, n.zoomGoToOpts); return }
+                            if (ext) { goToCancellable(view, ext, n.zoomGoToOpts); return }
                         }
 
                         // Fixed-scale (default): go to the location at the source's scale.
@@ -633,7 +695,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                             else if (loc.extent?.center) loc = loc.extent.center
                             else return
                         }
-                        view.goTo({ target: loc, scale: n.zoomScale }, n.zoomGoToOpts)
+                        goToCancellable(view, { target: loc, scale: n.zoomScale }, n.zoomGoToOpts)
                     })
                 }
 
@@ -658,30 +720,40 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     searchWidget.addEventListener('arcgisSelectResult', async (evt: any) => {
                         const event = evt?.detail
                         beaconRef.current?.action('lookup')
-                        const resultName = event?.result?.name || 'Search result'
+                        const resultName = event?.result?.name || __t("searchResults")
                         const feature = event?.result?.feature
                         const location = feature?.geometry
                         if (!location || location.type !== 'point') return
+                        // Cancel the previous lookup so a slow one can never open a stale popup.
+                        try { lookupAbortRef.current?.abort() } catch { /* noop */ }
+                        const ctrl = new AbortController()
+                        lookupAbortRef.current = ctrl
+                        const signal = ctrl.signal
                         const sections: string[] = []
                         for (const rule of rules) {
+                            if (signal.aborted) return
                             const layer = ruleLayers[rule.layerUrl]
                             try {
-                                await layer.load()
+                                await layer.load({ signal })
                                 const q = layer.createQuery()
                                 q.geometry = location
                                 q.spatialRelationship = (rule.spatialRelationship as any) || 'intersects'
                                 q.returnGeometry = false
                                 q.outFields = ['*']
-                                const res = await layer.queryFeatures(q)
+                                const res = await layer.queryFeatures(q, { signal })
                                 const matched = res.features?.[0]
                                 const attrs = matched ? matched.attributes : null
                                 const html = buildLookupRuleHtml(rule, resultName, attrs, layer.fields as any, urlRules)
                                 if (html) sections.push(html)
                             } catch (err) {
+                                // A cancelled lookup is not a failed layer.
+                                if (signal.aborted || (err as any)?.name === 'AbortError') return
                                 beaconRef.current?.error(err, 'lookup')
                                 console.error('[Search Custom] Lookup rule query failed:', rule.layerUrl, err)
                             }
                         }
+                        if (signal.aborted || cancelled) return
+                        if (lookupAbortRef.current === ctrl) lookupAbortRef.current = null
                         if (!navRef.current.openPopupOnSelect) return
                         const content = `<div class="popup-details" style="padding:10px;">${sections.join('<hr/>')}</div>`
                         const popupArgs = { title: applyTokens(__tc(custom.spatialPopupTitle, "result"), resultName, {}), content, location }
@@ -737,12 +809,21 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
         return () => {
             cancelled = true
+            try { lookupAbortRef.current?.abort() } catch { /* noop */ }
+            lookupAbortRef.current = null
+            try { goToAbortRef.current?.abort() } catch { /* noop */ }
+            goToAbortRef.current = null
             try { termWatchRef.current?.remove?.() } catch { /* noop */ }
             termWatchRef.current = null
             if (searchWidgetRef.current) {
                 disposeSearchElement(searchWidgetRef.current, view, dockOnMap)
                 searchWidgetRef.current = null
             }
+            // Put back the map popup settings and web map layer popups this build changed.
+            for (let i = restores.length - 1; i >= 0; i--) {
+                try { restores[i]() } catch { /* noop */ }
+            }
+            restores.length = 0
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [jimuMapView, structuralKey, useMapWidgetIds, dsReadyTick])

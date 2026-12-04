@@ -12,8 +12,8 @@ for your own services.
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19 or 1.20 (built and tested on these; they run React 19).
-- Experience Builder 1.18 and earlier run React 18 and are not supported.
+- ArcGIS Experience Builder Developer Edition 1.22 (built and tested on this release; ArcGIS Maps SDK for JavaScript 5.2, React 19).
+- The search box is the Maps SDK `arcgis-search` component. Experience Builder 1.18 and earlier run React 18 and are not supported.
 - This widget declares no extra npm dependencies; it uses only the ArcGIS Maps SDK and Experience Builder framework modules that EB already provides.
 
 ## What it does

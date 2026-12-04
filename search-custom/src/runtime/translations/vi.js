@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Xoá lịch sử tìm kiếm gần đây",
         uiClearRecentSearches: "Xoá các tìm kiếm gần đây",
         openLink: "Mở liên kết",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Không có bản đồ liên kết. Mở thiết lập của thiết lập thiết lập ô điều khiển này và chọn bản đồ dưới “Map ô điều khiển.",
         customSearchIsTurnedOffIn: "Tìm kiếm tự chọn bị tắt trong thiết lập.",
         location: "{LOCATION}",

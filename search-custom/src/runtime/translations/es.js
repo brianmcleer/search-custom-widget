@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Clear recent search history",
         uiClearRecentSearches: "Búsquedas recientes claras",
         openLink: "Enlace abierto",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "No hay mapa vinculado. Abra la configuración de este widget y elija su mapa bajo “Map widget”.",
         customSearchIsTurnedOffIn: "La búsqueda personalizada se apaga en la configuración.",
         location: "{LOCATION}",

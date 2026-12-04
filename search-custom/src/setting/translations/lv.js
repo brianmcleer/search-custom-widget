@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Eksportēt neizdevās: {value1}",
         importFailedValue1: "Neizdevās importēt: {value1}",
         exportFailed: "Eksportēšana neizdevās:",
-        importFailed: "Neizdevās importēt:"
+        importFailed: "Neizdevās importēt:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Slānis",
+        openLink: "Atvērt saiti",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

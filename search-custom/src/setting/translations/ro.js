@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Exportul a eșuat: {value1}",
         importFailedValue1: "Importul a eșuat: {value1}",
         exportFailed: "Export eşuat:",
-        importFailed: "Importul a eșuat:"
+        importFailed: "Importul a eșuat:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Strat tematic",
+        openLink: "Deschide legătura",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

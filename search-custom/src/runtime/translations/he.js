@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "היסטוריה של חיפוש",
         uiClearRecentSearches: "חיפושים אחרונים",
         openLink: "קישור פתוח",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "אין מפה מקושרת. פתח את ההגדרות של widget ובחר את המפה תחת \"Map widget\".",
         customSearchIsTurnedOffIn: "חיפוש מותאם בהגדרות.",
         location: "{LOCATION}",

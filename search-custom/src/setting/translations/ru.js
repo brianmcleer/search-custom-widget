@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Экспорт провалился: {value1}",
         importFailedValue1: "Импорт провалился: {value1}",
         exportFailed: "Экспорт не удался:",
-        importFailed: "Импорт провалился:"
+        importFailed: "Импорт провалился:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Слой",
+        openLink: "Открытая ссылка",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

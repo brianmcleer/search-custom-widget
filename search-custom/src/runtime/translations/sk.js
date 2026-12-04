@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Vyčistiť nedávnu históriu vyhľadávania",
         uiClearRecentSearches: "Vyčistiť nedávne vyhľadávanie",
         openLink: "Otvoriť odkaz",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Žiadna mapa spojená. Otvorte tento widgety nastavenia a vyberte si mapu pod",
         customSearchIsTurnedOffIn: "Vlastné vyhľadávanie je vypnuté v nastaveniach.",
         location: "{LOCATION}",

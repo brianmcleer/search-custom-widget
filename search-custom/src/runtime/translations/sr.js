@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Очисти скорашњу историју претраге",
         uiClearRecentSearches: "Очисти скорашње претраге",
         openLink: "Otvori link",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Nema mape. Otvorite postavke ovog grafičkog elementa i izaberite mapu pod “Map widget”.",
         customSearchIsTurnedOffIn: "Vlastita pretraga je iskljuèena u postavkama.",
         location: "{LOCATION}",

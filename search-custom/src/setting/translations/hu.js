@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Nem sikerült exportálni: {value1}",
         importFailedValue1: "Nem sikerült importálni: {value1}",
         exportFailed: "Az exportálás nem sikerült:",
-        importFailed: "Nem sikerült importálni:"
+        importFailed: "Nem sikerült importálni:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Réteg",
+        openLink: "Megnyitás",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

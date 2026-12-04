@@ -38,7 +38,7 @@ If you clone the repository instead of using the zip, delete `search-custom/src/
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition 1.19 or 1.20 (React 19). EB 1.18 and earlier are not supported.
+- ArcGIS Experience Builder Developer Edition 1.22 (ArcGIS Maps SDK for JavaScript 5.2, React 19). EB 1.18 and earlier are not supported.
 
 ## Publishing updates (for the maintainer)
 

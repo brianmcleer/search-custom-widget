@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Καθαρισμός πρόσφατου ιστορικού αναζήτησης",
         uiClearRecentSearches: "Καθαρισμός πρόσφατων αναζητήσεων",
         openLink: "Άνοιγμα δεσμού",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Δεν συνδέεται χάρτης. Ανοίξτε τις ρυθμίσεις αυτού του γραφικού συστατικού και επιλέξτε το χάρτη σας στο “Map widget”.",
         customSearchIsTurnedOffIn: "Η προσαρμοσμένη αναζήτηση είναι απενεργοποιημένη στις ρυθμίσεις.",
         location: "{LOCATION}",

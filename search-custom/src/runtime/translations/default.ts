@@ -17,6 +17,8 @@ export default {
   uiClearRecentSearchHistory: 'Clear recent search history',
   uiClearRecentSearches: 'Clear recent searches',
   openLink: 'Open link',
+  opensInNewTab: '{label}, opens in a new tab',
+  initializing: 'Initializing…',
   noMapLinkedOpenThisWidget: 'No map linked. Open this widget’s settings and choose your map under “Map widget”.',
   customSearchIsTurnedOffIn: 'Custom search is turned off in settings.',
   location: '{LOCATION}',

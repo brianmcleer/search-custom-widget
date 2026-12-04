@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Tyhjennä äskettäinen hakuhistoria",
         uiClearRecentSearches: "Tyhjennä viimeaikaiset haut",
         openLink: "Avoin linkki",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Karttaa ei ole yhdistetty. Avaa tämä widget... asetukset ja valitse karttasi alla ...",
         customSearchIsTurnedOffIn: "Oma haku on pois päältä asetuksista.",
         location: "{LOCATION}",

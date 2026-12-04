@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Klare aktuelle Suchhistorie",
         uiClearRecentSearches: "Klare aktuelle Suchanfragen",
         openLink: "Offener Link",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Keine Karte verknüpft. Öffnen Sie die Einstellungen dieses Widgets und wählen Sie Ihre Karte unter \"Karten-Widget\".",
         customSearchIsTurnedOffIn: "Die benutzerdefinierte Suche ist in den Einstellungen deaktiviert.",
         location: "{LOCATION}",

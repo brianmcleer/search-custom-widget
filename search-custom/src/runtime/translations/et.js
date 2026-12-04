@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Puhasta hiljutine otsingute ajalugu",
         uiClearRecentSearches: "Värskete otsingute puhastamine",
         openLink: "Ava link",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Kaart pole ühendatud. Avage selle vidina seadistused ja valige oma kaart jaotises \"Map vidin\".",
         customSearchIsTurnedOffIn: "Kohandatud otsing on seadistustes välja lülitatud.",
         location: "{LOCATION}",

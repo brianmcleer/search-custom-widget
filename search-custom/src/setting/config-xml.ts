@@ -22,6 +22,7 @@
  *   </searchCustomConfig>
  */
 import type { CustomSearchConfig } from '../config'
+import { __t } from './i18n-t'
 
 export const XML_ROOT = 'searchCustomConfig'
 export const XML_SCHEMA_VERSION = '1'
@@ -102,20 +103,20 @@ const parseElement = (el: Element): any => {
  * Relies on the global DOMParser (always present in the EB settings iframe).
  */
 export const xmlToConfig = (xml: string): CustomSearchConfig => {
-  if (!xml || !xml.trim()) throw new Error('Empty XML.')
+  if (!xml || !xml.trim()) throw new Error(__t("xmlEmpty"))
   const DP: any = (typeof DOMParser !== 'undefined')
     ? DOMParser
     : (globalThis as any).DOMParser
-  if (!DP) throw new Error('No XML parser available in this environment.')
+  if (!DP) throw new Error(__t("xmlNoParser"))
   const doc = new DP().parseFromString(xml, 'application/xml')
 
   // DOMParser reports malformed XML via a <parsererror> element.
   const perr = doc.getElementsByTagName('parsererror')
-  if (perr && perr.length) throw new Error('Malformed XML - could not parse.')
+  if (perr && perr.length) throw new Error(__t("xmlMalformed"))
 
   const root = doc.documentElement
   if (!root || root.nodeName !== XML_ROOT) {
-    throw new Error(`Not a Search (Custom) config file - expected a <${XML_ROOT}> root element.`)
+    throw new Error(__t("xmlWrongRoot", { root: XML_ROOT }))
   }
 
   const cfg: Record<string, any> = {}

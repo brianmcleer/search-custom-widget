@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Exporteren mislukt: {value1}",
         importFailedValue1: "Importeren mislukt: {value1}",
         exportFailed: "Exporteren mislukt:",
-        importFailed: "Importeren mislukt:"
+        importFailed: "Importeren mislukt:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Kaartlaag",
+        openLink: "Verwijzing openen",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

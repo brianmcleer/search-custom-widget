@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Tīrīt neseno meklēšanas vēsturi",
         uiClearRecentSearches: "Notīrīt nesenos meklējumus",
         openLink: "Atvērt saiti",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Karte nav saistīta. Atveriet šīs logdaļas iestatījumus un izvēlieties karti zem “Map widget”.",
         customSearchIsTurnedOffIn: "Pielāgota meklēšana iestatījumos ir izslēgta.",
         location: "{LOCATION}",

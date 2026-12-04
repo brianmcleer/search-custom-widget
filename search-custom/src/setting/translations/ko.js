@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "수출 실패: {value1}",
         importFailedValue1: "수입 실패: {value1}",
         exportFailed: "내보내기에 실패했습니다:",
-        importFailed: "수입 실패:"
+        importFailed: "수입 실패:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "레이어",
+        openLink: "관련 링크",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

@@ -2,6 +2,20 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.22.1 (2026-12-04)
+
+- Esri check (WIDGETHANDOFF Section 22) against Experience Builder 1.22, ArcGIS Maps SDK for JavaScript (`@arcgis/core`) 5.2.0.
+- Changed: with Placement set to Map, the search box docks inside the map component (`jimuMapView.mapComponent.appendChild`, `referenceElement` set to it, corner slot from Map position; Manual has no slot). `view.ui.add` is only the fallback when there is no map component.
+- Fixed: spatial lookup queries are cancelled (`AbortSignal`) when a new result is selected and when the widget rebuilds or unmounts, so a slow lookup can no longer open a popup for an older result. A cancelled query is not logged as a failed layer.
+- Fixed: the widget no longer leaves its popup changes behind. The map's popup settings (docking, collapse, highlight, visible elements and so on) and any web map layer whose popup it turned on or replaced (Inherit and Layer template modes) are saved first and put back when the widget rebuilds or is removed.
+- Fixed: map moves after a search carry an `AbortSignal`; a new move or a rebuild/unmount cancels the old one, and a cancelled move is not logged as an error.
+- Fixed: popup content is escaped. Field values, aliases, result names and coded-value names are HTML-escaped in spatial lookup popups (author-written messages still allow HTML) and in the generated Arcade field list; link `href` and `aria-label` attributes are escaped, and a link that is not http(s), mailto or tel becomes inert.
+- Accessibility: transitions stop under `prefers-reduced-motion: reduce`, in the widget and in the search component's shadow root.
+- Language: "Initializing…", the "Search result" fallback name, "Open link" and "{label}, opens in a new tab" now come from `translations/default.ts` (new keys `initializing`, `opensInNewTab`); the Arcade popup places the field label where the translation puts it. Settings: new-source names, the default placeholder and link text, and the XML import errors are translated too.
+- Settings: Lookup rule Layer URL and URL rule Base URL use the same URL box as Service URL (http/https only).
+- Build: ambient declaration for the `arcgis-map-components` side-effect import added to `src/editor-shims.d.ts` (Visual Studio TS2882); the unused `esri/widgets/Search` declaration removed. `package-lock.json` version brought in line with `manifest.json` and `package.json`.
+- Docs: README requirements now name Experience Builder 1.22.
+
 ## 1.22.0 (2026-11-23)
 
 - Changed: the search box is now the Maps SDK `arcgis-search` component instead of the `Search` widget class. Reason: Esri deprecated the widgets in the ArcGIS Maps SDK for JavaScript at version 5.0 and plans to remove them as early as Q1 2027, so anything built on them stops working on an Experience Builder release that ships without them. See [Deprecation: Widgets in ArcGIS Maps SDK for JavaScript](https://support.esri.com/en-us/knowledge-base/deprecation-widgets-in-arcgis-maps-sdk-for-javascript-000040437).

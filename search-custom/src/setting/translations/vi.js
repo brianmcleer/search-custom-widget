@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Lỗi xuất: {value1}",
         importFailedValue1: "Nhập thất bại: {value1}",
         exportFailed: "Xuất không thành công:",
-        importFailed: "Nhập thất bại:"
+        importFailed: "Nhập thất bại:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Lớp",
+        openLink: "Mở liên kết",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

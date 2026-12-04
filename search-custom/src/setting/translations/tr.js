@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "İhracat başarısız oldu: {value1}",
         importFailedValue1: "İthalat başarısız oldu: {value1}",
         exportFailed: "Dışa aktarma başarısız:",
-        importFailed: "İthalat başarısız oldu:"
+        importFailed: "İthalat başarısız oldu:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Katman",
+        openLink: "Açık bağlantı",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

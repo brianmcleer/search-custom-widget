@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "최근 검색 기록",
         uiClearRecentSearches: "최근 검색",
         openLink: "관련 링크",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "지도 연결 없음. 이 위젯의 설정을 열고 “Map 위젯”.",
         customSearchIsTurnedOffIn: "사용자 정의 검색은 설정에서 꺼집니다.",
         location: "{LOCATION}",

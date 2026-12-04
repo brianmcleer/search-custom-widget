@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Eksport nie powiódł się: {value1}",
         importFailedValue1: "Importuj nieudany: {value1}",
         exportFailed: "Eksport nie powiódł się:",
-        importFailed: "Importuj nieudany:"
+        importFailed: "Importuj nieudany:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Warstwa",
+        openLink: "Otwórz link",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

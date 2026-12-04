@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "清除最近搜尋的歷史",
         uiClearRecentSearches: "清除最近的搜尋",
         openLink: "開啟連結",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "沒有地圖連結 。 開啟此元件的設定, 在「 映射元件」 下選擇您的地圖 。",
         customSearchIsTurnedOffIn: "自訂搜尋在設定中關閉 。",
         location: "{LOCATION}",

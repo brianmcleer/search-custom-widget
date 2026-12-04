@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Ясная недавняя история поиска",
         uiClearRecentSearches: "Явные недавние поиски",
         openLink: "Открытая ссылка",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Никакой карты. Откройте настройки этого виджета и выберите свою карту в разделе «Карта виджета».",
         customSearchIsTurnedOffIn: "Пользовательский поиск отключается в настройках.",
         location: "{LOCATION}",

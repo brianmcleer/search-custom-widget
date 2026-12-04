@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Șterge istoricul căutărilor recente",
         uiClearRecentSearches: "Șterge căutările recente",
         openLink: "Deschide legătura",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Nicio hartă legată. Deschideți acest widget setări și alegeți harta ta sub",
         customSearchIsTurnedOffIn: "Căutarea personalizată este oprită în setări.",
         location: "{LOCATION}",

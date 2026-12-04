@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "การส่งออกล้มเหลว: {value1}",
         importFailedValue1: "ล้มเหลวในการนําเข้า: {value1}",
         exportFailed: "การส่งออกล้มเหลว:",
-        importFailed: "ล้มเหลวในการนําเข้า:"
+        importFailed: "ล้มเหลวในการนําเข้า:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "ชั้นข้อมูล",
+        openLink: "เปิดลิงก์",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

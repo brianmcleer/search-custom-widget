@@ -46,7 +46,7 @@ const uid = (p: string) => `${p}_${Math.random().toString(36).slice(2, 8)}`
 const defaultCustom = (): CustomSearchConfig => ({
   enabled: true,
   containerWidth: 300,
-  allPlaceholder: 'Search for an address',
+  allPlaceholder: __t("defaultAllPlaceholder"),
   includeDefaultSources: false,
   defaultZoomScale: 1000,
   autoSelect: true,
@@ -134,7 +134,7 @@ const Setting = (props: SettingProps) => {
   const applyImport = (xml: string) => {
     try {
       const incoming = xmlToConfig(xml)
-      if (!incoming || typeof incoming !== 'object') throw new Error('No configuration found.')
+      if (!incoming || typeof incoming !== 'object') throw new Error(__t("noConfigurationFound"))
       // Merge onto defaults so any field absent in an older export is sensibly filled.
       const merged: CustomSearchConfig = { ...defaultCustom(), ...incoming }
       commit(merged)
@@ -175,8 +175,8 @@ const Setting = (props: SettingProps) => {
     const sources = [...(custom.sources || [])]
     const id = uid('src')
     sources.push(kind === CustomSourceKind.Geocode
-      ? { id, kind, name: 'Locator', url: '', singleLineFieldName: 'SingleLine', maxSuggestions: 10, maxResults: 5, suggest: true }
-      : { id, kind, name: 'Layer', url: '', searchFields: [], displayField: '', exactMatch: false, zoomScale: custom.defaultZoomScale ?? 1000 })
+      ? { id, kind, name: __t("defaultLocatorName"), url: '', singleLineFieldName: 'SingleLine', maxSuggestions: 10, maxResults: 5, suggest: true }
+      : { id, kind, name: __t("defaultLayerName"), url: '', searchFields: [], displayField: '', exactMatch: false, zoomScale: custom.defaultZoomScale ?? 1000 })
     setExpandedIds(prev => new Set(prev).add(id)) // open the new card so it's ready to edit
     patch({ sources })
   }
@@ -276,7 +276,7 @@ const Setting = (props: SettingProps) => {
   }
   const addUrlRule = () => {
     const urlRules = [...(custom.urlRules || [])]
-    urlRules.push({ id: uid('url'), matchType: 'startsWith', pattern: 'http', baseUrl: '', linkText: 'Open link' })
+    urlRules.push({ id: uid('url'), matchType: 'startsWith', pattern: 'http', baseUrl: '', linkText: __t("openLink") })
     patch({ urlRules })
   }
   const removeUrlRule = (i: number) => {
@@ -851,7 +851,8 @@ const Setting = (props: SettingProps) => {
                 <Switch aria-label={t('enabled')} checked={r.enabled !== false} onChange={e => updateRule(i, { enabled: e.target.checked })} />
               </SettingRow>
               <SettingRow flow='wrap' label={t('layerUrl')}>
-                <TextInput aria-label={t('layerUrl')} defaultValue={r.layerUrl} className='w-100' onAcceptValue={v => updateRule(i, { layerUrl: v })} />
+                <UrlInput aria-label={t('layerUrl')} value={r.layerUrl || ''} schemes={['https', 'http']} className='w-100'
+                  onChange={(res: any) => updateRule(i, { layerUrl: (res && typeof res === 'object') ? (res.value ?? '') : (res ?? '') })} />
               </SettingRow>
               <SettingRow flow='wrap' label={t('outputType')}>
                 <Select aria-label={t('outputType')} value={r.outputType} onChange={e => updateRule(i, { outputType: e.target.value as LookupOutputType })}>
@@ -919,7 +920,8 @@ const Setting = (props: SettingProps) => {
               <TextInput aria-label={t('pattern')} defaultValue={u.pattern} className='w-100' onAcceptValue={v => updateUrlRule(i, { pattern: v })} />
             </SettingRow>
             <SettingRow flow='wrap' label={t('baseUrl')}>
-              <TextInput aria-label={t('baseUrl')} defaultValue={u.baseUrl} className='w-100' onAcceptValue={v => updateUrlRule(i, { baseUrl: v })} />
+              <UrlInput aria-label={t('baseUrl')} value={u.baseUrl || ''} schemes={['https', 'http']} className='w-100'
+                onChange={(res: any) => updateUrlRule(i, { baseUrl: (res && typeof res === 'object') ? (res.value ?? '') : (res ?? '') })} />
             </SettingRow>
             <SettingRow flow='wrap' label={t('linkText')}>
               <TextInput aria-label={t('linkText')} defaultValue={u.linkText || ''} className='w-100' onAcceptValue={v => updateUrlRule(i, { linkText: v })} />

@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Export selhal: {value1}",
         importFailedValue1: "Import selhal: {value1}",
         exportFailed: "Export se nezdařil:",
-        importFailed: "Import selhal:"
+        importFailed: "Import selhal:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Vrstva",
+        openLink: "Otevřít odkaz",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

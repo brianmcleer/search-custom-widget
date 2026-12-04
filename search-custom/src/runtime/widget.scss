@@ -431,3 +431,12 @@
         box-shadow: 0 0 0 2px var(--sc-accent) !important;
     }
 }
+
+// Motion stops for people who ask for less of it (WCAG 2.3.3).
+@media (prefers-reduced-motion: reduce) {
+    .widget-search,
+    .widget-search * {
+        transition: none !important;
+        animation: none !important;
+    }
+}

@@ -238,7 +238,16 @@ System.register([], function (e) {
         exportFailedValue1: "Izvoz ni uspel: {value1}",
         importFailedValue1: "Uvoz ni uspel: {value1}",
         exportFailed: "Izvoz ni uspel:",
-        importFailed: "Uvoz ni uspel:"
+        importFailed: "Uvoz ni uspel:",
+        defaultAllPlaceholder: "Search for an address",
+        defaultLocatorName: "Locator",
+        defaultLayerName: "Sloj",
+        openLink: "Odpri povezavo",
+        noConfigurationFound: "No configuration found.",
+        xmlEmpty: "Empty XML.",
+        xmlNoParser: "No XML parser available in this environment.",
+        xmlMalformed: "Malformed XML. It could not be read.",
+        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
       })
     }
   }

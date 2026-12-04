@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "Bersihkan riwayat pencarian baru-baru ini",
         uiClearRecentSearches: "Bersihkan pencarian baru-baru ini",
         openLink: "Buka tautan",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Tidak ada peta yang terhubung. Buka pengaturan widget ini dan pilih peta Anda di bawah \"Peta widget\".",
         customSearchIsTurnedOffIn: "Pencarian kustom dimatikan dalam pengaturan.",
         location: "{LOCATION}",

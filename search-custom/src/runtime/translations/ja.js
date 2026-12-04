@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "最近の検索履歴をクリア",
         uiClearRecentSearches: "最近の検索をクリア",
         openLink: "サイトマップ",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "サイトマップ ウィジェットの設定を開き、「マップウィジェット」の下のマップを選択します。",
         customSearchIsTurnedOffIn: "設定でカスタム検索がオフになっています。",
         location: "{LOCATION}",

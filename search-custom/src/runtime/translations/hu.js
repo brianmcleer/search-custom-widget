@@ -21,6 +21,8 @@ System.register([], function (e) {
         uiClearRecentSearchHistory: "A legutóbbi keresési előzmények törlése",
         uiClearRecentSearches: "A legutóbbi keresések törlése",
         openLink: "Megnyitás",
+        opensInNewTab: "{label}, opens in a new tab",
+        initializing: "Initializing…",
         noMapLinkedOpenThisWidget: "Nincs térképek összekötve. Nyissa meg a widget beállításokat, és válassza ki a térképet a \"Térkép widget\".",
         customSearchIsTurnedOffIn: "Egyéni keresés ki van kapcsolva a beállításokban.",
         location: "{LOCATION}",
