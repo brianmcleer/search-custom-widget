@@ -4,7 +4,7 @@
 
 A customized ArcGIS Experience Builder Search widget for the City of Grand Junction, CO. It extends Esri's stock Search widget into a single, settings-driven widget: multi-source search (feature layers, geocoders, and app data sources), optional Arcade auto-field layer popups, web-map popup inheritance, spatial-lookup popups, a full set of MapView popup display options, and XML export/import to move whole configurations between apps without re-keying them.
 
-The downloadable widget lives in the `search-custom` subfolder. Download a release, drop that folder into your Experience Builder install, and run the standard client `npm install`. See the widget's own README for the feature list and install steps.
+The downloadable widget lives in the `search-custom` subfolder. Download a release, drop that folder into your Experience Builder install, and run the standard client install (`pnpm install` on Experience Builder 1.21 and later). See the widget's own README for the feature list and install steps.
 
 ## Repository layout
 
