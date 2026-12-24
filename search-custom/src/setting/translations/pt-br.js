@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "A importação falhou: {value1}",
         exportFailed: "Não foi possível exportar:",
         importFailed: "A importação falhou:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Procure um endereço.",
+        defaultLocatorName: "Localização",
         defaultLayerName: "Camada",
         openLink: "Abrir link",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nenhuma configuração encontrada.",
+        xmlEmpty: "XML vazio.",
+        xmlNoParser: "Nenhum analisador XML disponível neste ambiente.",
+        xmlMalformed: "XML mal formado. Não podia ser lido.",
+        xmlWrongRoot: "Não é um arquivo de configuração. Esperado um {root} Elemento raiz."
       })
     }
   }

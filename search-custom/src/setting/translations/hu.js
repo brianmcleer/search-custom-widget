@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Nem sikerült importálni: {value1}",
         exportFailed: "Az exportálás nem sikerült:",
         importFailed: "Nem sikerült importálni:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Cím keresése",
+        defaultLocatorName: "Helymeghatározó",
         defaultLayerName: "Réteg",
         openLink: "Megnyitás",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nem található konfiguráció.",
+        xmlEmpty: "Üres XML.",
+        xmlNoParser: "Ebben a környezetben nincs XML elemező.",
+        xmlMalformed: "Hibás XML. Nem lehetett olvasni.",
+        xmlWrongRoot: "Nem egy Search (Custom) config fájl. Várt {root} gyökér elem."
       })
     }
   }

@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Импорт провалился: {value1}",
         exportFailed: "Экспорт не удался:",
         importFailed: "Импорт провалился:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Поиск по адресу",
+        defaultLocatorName: "локатор",
         defaultLayerName: "Слой",
         openLink: "Открытая ссылка",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Конфигурация не найдена.",
+        xmlEmpty: "Пустой XML.",
+        xmlNoParser: "XML-парсер не доступен в этой среде.",
+        xmlMalformed: "Неправильный XML. Его нельзя было прочитать.",
+        xmlWrongRoot: "Нет файла конфигурации поиска (Custom). Ожидаемый a {root} Корневой элемент."
       })
     }
   }

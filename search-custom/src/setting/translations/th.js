@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "ล้มเหลวในการนําเข้า: {value1}",
         exportFailed: "การส่งออกล้มเหลว:",
         importFailed: "ล้มเหลวในการนําเข้า:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "ค้นหาที่อยู่",
+        defaultLocatorName: "ตัวบันทึกการทํางาน",
         defaultLayerName: "ชั้นข้อมูล",
         openLink: "เปิดลิงก์",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "ไม่พบการปรับแต่ง",
+        xmlEmpty: "XML ว่าง",
+        xmlNoParser: "ไม่มีตัววิเคราะห์ XML ในสภาพแวดล้อมนี้",
+        xmlMalformed: "รูปแบบ XML ไม่ถูกต้อง อ่านไม่ออก",
+        xmlWrongRoot: "ไม่ใช่แฟ้มปรับแต่งการค้นหา (Custom) คาดว่าจะ {root} องค์ประกอบราก"
       })
     }
   }

@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Uvoz ni uspel: {value1}",
         exportFailed: "Izvoz ni uspel:",
         importFailed: "Uvoz ni uspel:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Iskanje naslova",
         defaultLocatorName: "Locator",
         defaultLayerName: "Sloj",
         openLink: "Odpri povezavo",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Ni moč najti nastavitve.",
+        xmlEmpty: "Prazen XML.",
+        xmlNoParser: "V tem okolju ni razčlenjevalnika XML.",
+        xmlMalformed: "Nepravilen XML. Ni se dalo prebrati.",
+        xmlWrongRoot: "Ni nastavitvena datoteka za iskanje (Custom). Pričakovana a {root} korenski element."
       })
     }
   }

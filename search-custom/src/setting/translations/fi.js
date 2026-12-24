@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Tuonti epäonnistui: {value1}",
         exportFailed: "Vieminen epäonnistui:",
         importFailed: "Tuonti epäonnistui:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Etsi osoitetta",
+        defaultLocatorName: "Sijainti",
         defaultLayerName: "Karttataso",
         openLink: "Avoin linkki",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Konfiguraatiota ei löytynyt.",
+        xmlEmpty: "Tyhjä XML.",
+        xmlNoParser: "XML-parseria ei ole saatavilla tässä ympäristössä.",
+        xmlMalformed: "Epämuodostunut XML. Sitä ei voitu lukea.",
+        xmlWrongRoot: "Ei hakutiedostoa (Muokkaa) config-tiedostoa. Odotettu {root} peruselementti."
       })
     }
   }

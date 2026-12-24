@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Грешка при импортиране: {value1}",
         exportFailed: "Неуспешен експорт:",
         importFailed: "Грешка при импортиране:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Търсене на адрес",
+        defaultLocatorName: "Локатор",
         defaultLayerName: "Слой",
         openLink: "Отваряне на връзка",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Не е намерена конфигурация.",
+        xmlEmpty: "Празен XML.",
+        xmlNoParser: "Няма XML парсер в тази среда.",
+        xmlMalformed: "Неправилен XML. Не може да се прочете.",
+        xmlWrongRoot: "Не е файл за търсене (Custom). Очаквано {root} коренов елемент."
       })
     }
   }

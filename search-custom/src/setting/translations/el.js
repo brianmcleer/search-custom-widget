@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Αποτυχία εισαγωγής: {value1}",
         exportFailed: "Η εξαγωγή απέτυχε:",
         importFailed: "Αποτυχία εισαγωγής:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Αναζήτηση διεύθυνσης",
+        defaultLocatorName: "Εντοπιστής",
         defaultLayerName: "Θεματικό επίπεδο",
         openLink: "Άνοιγμα δεσμού",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Δε βρέθηκαν ρυθμίσεις.",
+        xmlEmpty: "Κενό XML.",
+        xmlNoParser: "Δεν υπάρχει αναλυτής XML σε αυτό το περιβάλλον.",
+        xmlMalformed: "Λανθασμένη XML. Δεν μπορούσε να διαβαστεί.",
+        xmlWrongRoot: "Δεν υπάρχει αρχείο ρυθμίσεων αναζήτησης (Custom). Αναμενόμενο {root} ριζικό στοιχείο."
       })
     }
   }

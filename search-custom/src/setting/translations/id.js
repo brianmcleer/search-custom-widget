@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Impor gagal: {value1}",
         exportFailed: "Ekspor gagal:",
         importFailed: "Impor gagal:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Cari alamat",
+        defaultLocatorName: "Lokasi",
         defaultLayerName: "Lapis",
         openLink: "Buka tautan",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Tak ditemukan konfigurasi.",
+        xmlEmpty: "XML kosong.",
+        xmlNoParser: "Parser XML tidak tersedia dalam lingkungan ini.",
+        xmlMalformed: "XML rusak. Ini tidak bisa dibaca.",
+        xmlWrongRoot: "Bukan berkas konfigurasi Pencarian (Ubahan). Diduga {root} elemen akar."
       })
     }
   }

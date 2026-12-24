@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "インポート失敗: {value1}",
         exportFailed: "エクスポートできません:",
         importFailed: "インポート失敗:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "アドレスを検索",
+        defaultLocatorName: "ログイン",
         defaultLayerName: "レイヤー",
         openLink: "サイトマップ",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "構成が見つかりません。",
+        xmlEmpty: "XML を空にします。",
+        xmlNoParser: "この環境ではXMLパーサは使用できません。",
+        xmlMalformed: "変形したXML。 読むことができませんでした。",
+        xmlWrongRoot: "検索(カスタム)設定ファイルではなく。 期待される {root} ルート要素。"
       })
     }
   }

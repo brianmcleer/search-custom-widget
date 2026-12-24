@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Import nurjus: {value1}",
         exportFailed: "Eksport nurjus:",
         importFailed: "Import nurjus:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Aadressi otsimine",
+        defaultLocatorName: "Lokaator",
         defaultLayerName: "Kiht",
         openLink: "Ava link",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Seadistusi ei leitud.",
+        xmlEmpty: "Tühi XML.",
+        xmlNoParser: "Selles keskkonnas pole XML-parser saadaval.",
+        xmlMalformed: "Vigane XML. Seda ei saanud lugeda.",
+        xmlWrongRoot: "Mitte otsingu (Custom) seadistustefail. Oodati {root} juureelement."
       })
     }
   }

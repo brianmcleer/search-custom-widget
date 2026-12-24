@@ -42,7 +42,7 @@ location, suggestions, max results, within-view, prefix/suffix, filters, etc.).
    ```
 
    Do not nest it a second level deep (for example `widgets/search-custom/search-custom/`). A second-level nest is the usual reason a widget does not register.
-3. From the `client` folder, run `npm install`. Experience Builder installs widget dependencies automatically from `package.json`, so there are no per-dependency commands to run. This widget declares no extra dependencies, so this step is just the standard client install.
+3. From the `client` folder, run `pnpm install` (on Experience Builder 1.20 and earlier, `npm install`). Experience Builder installs widget dependencies automatically from `package.json`, so there are no per-dependency commands to run. This widget declares no extra dependencies, so this step is just the standard client install.
 4. Start or restart the client (`npm start`), then hard-refresh the builder (Ctrl+Shift+R).
 5. Add **Search (Custom)** to a page, select the map widget in settings, then configure it (or import an XML configuration, see below).
 

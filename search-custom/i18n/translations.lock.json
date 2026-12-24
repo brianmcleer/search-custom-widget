@@ -39,16 +39,16 @@
       },
       "locales": {
         "ar": {
-          "file": "5b9ff682e447",
+          "file": "345bf4e26b9a",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -80,6 +80,16 @@
               "t": "وصلة مفتوحة",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}يَفْتحُ في tab جديد",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "بدء...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "لا توجد خريطة مرتبطة افتحوا هذه اللوحات واختاروا خرائطكم تحت عنوان \" ماب ويدغي \" .",
@@ -119,16 +129,16 @@
           }
         },
         "bg": {
-          "file": "28b6d3884e1b",
+          "file": "635c855a58f3",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -160,6 +170,16 @@
               "t": "Отваряне на връзка",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, отваря се в нов раздел",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Начало...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Няма карта свързана. Отворете този джаджа настройките и изберете вашата карта под год.",
@@ -274,16 +294,16 @@
           }
         },
         "ca": {
-          "file": "8126d35bafff",
+          "file": "fcf9ea0bd0ab",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -315,6 +335,16 @@
               "t": "Obre l' enllaç",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, obre en una nova pestanya",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "S' està inicialitzant...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "No hi ha cap mapa enllaçat. Obre aquest arranjament de l' estri 2001- Settings i escolliu el mapa sota l' estri DOCTYPEMap.",
@@ -354,16 +384,16 @@
           }
         },
         "cs": {
-          "file": "caeb223918a7",
+          "file": "e06d54d9e6bd",
           "counts": {
             "esri": 13,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -400,6 +430,16 @@
               "t": "Otevřít odkaz",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otevře v nové kartě",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicializace...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Žádná mapa není propojena. Otevřete nastavení tohoto widgetu a vyberte si mapu pod \"Map widget\".",
@@ -439,16 +479,16 @@
           }
         },
         "da": {
-          "file": "e05897113a1c",
+          "file": "1f58ec704b7b",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -480,6 +520,16 @@
               "t": "Åbn link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, åbner i en ny fane",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initialisering...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Intet kort. Åbn denne kontrol indstillinger og vælg dit kort under \"Kort kontrol\".",
@@ -519,16 +569,16 @@
           }
         },
         "de": {
-          "file": "69e9d14f1351",
+          "file": "63cc338b961e",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -560,6 +610,16 @@
               "t": "Offener Link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, öffnet sich in einem neuen Tab",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initialisierung...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Keine Karte verknüpft. Öffnen Sie die Einstellungen dieses Widgets und wählen Sie Ihre Karte unter \"Karten-Widget\".",
@@ -599,16 +659,16 @@
           }
         },
         "el": {
-          "file": "428cc5857f0c",
+          "file": "cd8b8131d533",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -640,6 +700,16 @@
               "t": "Άνοιγμα δεσμού",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, ανοίγει σε μια νέα καρτέλα",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Αρχικοποίηση...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Δεν συνδέεται χάρτης. Ανοίξτε τις ρυθμίσεις αυτού του γραφικού συστατικού και επιλέξτε το χάρτη σας στο “Map widget”.",
@@ -679,16 +749,16 @@
           }
         },
         "es": {
-          "file": "a9c6467babe0",
+          "file": "eb00a07e1af1",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -720,6 +790,16 @@
               "t": "Enlace abierto",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, se abre en una nueva pestaña",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Iniciando...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "No hay mapa vinculado. Abra la configuración de este widget y elija su mapa bajo “Map widget”.",
@@ -759,16 +839,16 @@
           }
         },
         "et": {
-          "file": "e7bc89184272",
+          "file": "e5f48d922845",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -800,6 +880,16 @@
               "t": "Ava link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, avaneb uuel kaardil",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initsialiseerimine...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Kaart pole ühendatud. Avage selle vidina seadistused ja valige oma kaart jaotises \"Map vidin\".",
@@ -839,16 +929,16 @@
           }
         },
         "fi": {
-          "file": "6e3dafd493dd",
+          "file": "df86b2eee035",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -880,6 +970,16 @@
               "t": "Avoin linkki",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, avautuu uudessa välilehdessä",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Alustetaan...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Karttaa ei ole yhdistetty. Avaa tämä widget... asetukset ja valitse karttasi alla ...",
@@ -919,16 +1019,16 @@
           }
         },
         "fr": {
-          "file": "42c80b8e666a",
+          "file": "c1b891324386",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -960,6 +1060,16 @@
               "t": "Ouvrir le lien",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, ouvre dans un nouvel onglet",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initialisation...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Pas de carte liée. Ouvrez les paramètres de ce widget et choisissez votre carte sous le widget \"Map\".",
@@ -999,16 +1109,16 @@
           }
         },
         "he": {
-          "file": "0ae6fc5f81d6",
+          "file": "639f1482a848",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1040,6 +1150,16 @@
               "t": "קישור פתוח",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}פותחים בכרטיסיה חדשה",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "תחילת...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "אין מפה מקושרת. פתח את ההגדרות של widget ובחר את המפה תחת \"Map widget\".",
@@ -1079,16 +1199,16 @@
           }
         },
         "hr": {
-          "file": "cc64aaf0de2a",
+          "file": "68b89f936168",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1120,6 +1240,16 @@
               "t": "Otvori poveznicu",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otvara se u novoj kartici",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicijaliziram...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Karta nije povezana. Otvorite postavke ovog grafičkog elementa i odaberite kartu pod “Map widget”.",
@@ -1159,16 +1289,16 @@
           }
         },
         "hu": {
-          "file": "e5b83c2e88ac",
+          "file": "a45b61cfb460",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1200,6 +1330,16 @@
               "t": "Megnyitás",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, nyit egy új lapon",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Indítás...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nincs térképek összekötve. Nyissa meg a widget beállításokat, és válassza ki a térképet a \"Térkép widget\".",
@@ -1239,16 +1379,16 @@
           }
         },
         "id": {
-          "file": "4b12b0bbf686",
+          "file": "38656569ca32",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1285,6 +1425,16 @@
               "t": "Buka tautan",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, dibuka dalam tab baru",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Menginisialisasi...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Tidak ada peta yang terhubung. Buka pengaturan widget ini dan pilih peta Anda di bawah \"Peta widget\".",
@@ -1324,16 +1474,16 @@
           }
         },
         "it": {
-          "file": "7e656cbd8407",
+          "file": "6b083a338ac4",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1365,6 +1515,16 @@
               "t": "Apri il link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, si apre in una nuova scheda",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inizializzazione...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nessuna mappa collegata. Aprire le impostazioni di questo widget e scegliere la mappa sotto “Map widget”.",
@@ -1404,16 +1564,16 @@
           }
         },
         "ja": {
-          "file": "a8216c52a86c",
+          "file": "c2905a39ce47",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1450,6 +1610,16 @@
               "t": "サイトマップ",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, 新しいタブで開きます",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "初期化...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "サイトマップ ウィジェットの設定を開き、「マップウィジェット」の下のマップを選択します。",
@@ -1489,16 +1659,16 @@
           }
         },
         "ko": {
-          "file": "463ee729efee",
+          "file": "ab701a1971b7",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1530,6 +1700,16 @@
               "t": "관련 링크",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, 새 탭에서 열립니다",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "초기화 ...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "지도 연결 없음. 이 위젯의 설정을 열고 “Map 위젯”.",
@@ -1569,16 +1749,16 @@
           }
         },
         "lt": {
-          "file": "3d6f660b6aa2",
+          "file": "8a471170c23a",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1610,6 +1790,16 @@
               "t": "Atvira nuoroda",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, atidaro naujoje kortelėje",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicijuojama...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nesusietas žemėlapis. Atidarykite šio valdiklio nustatymus ir pasirinkite žemėlapį skiltyje \"Žemėlapio valdiklis\".",
@@ -1649,16 +1839,16 @@
           }
         },
         "lv": {
-          "file": "406f964fdd85",
+          "file": "f15bb9ec2f21",
           "counts": {
             "esri": 13,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 3,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1701,6 +1891,16 @@
               "src": "machine",
               "h": "d2de1a2831e7"
             },
+            "opensInNewTab": {
+              "t": "{label}, atver jaunā cilnē",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicializē...",
+              "src": "machine",
+              "h": "2daef19354e7"
+            },
             "noMapLinkedOpenThisWidget": {
               "t": "Karte nav saistīta. Atveriet šīs logdaļas iestatījumus un izvēlieties karti zem “Map widget”.",
               "src": "machine",
@@ -1739,16 +1939,16 @@
           }
         },
         "no": {
-          "file": "ebfb363c4ea1",
+          "file": "515edebc2024",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 13,
+            "machine": 15,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1780,6 +1980,16 @@
               "t": "Åpne lenke",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, åpner i en ny fane",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Innledende...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Ingen kart knyttet. Åpne denne widgetens innstillinger og velg kartet ditt under \\\"Map widget\\\".",
@@ -1819,16 +2029,16 @@
           }
         },
         "nl": {
-          "file": "1302a6d9afc2",
+          "file": "a6dabd91a4f3",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1860,6 +2070,16 @@
               "t": "Verwijzing openen",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, opent in een nieuw tabblad",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initialiseren...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Geen kaart gekoppeld. Open dit widget-instellingen en kies uw kaart onder de map widget.",
@@ -1899,16 +2119,16 @@
           }
         },
         "pl": {
-          "file": "bdbb41a5126b",
+          "file": "a179ed65eec2",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1940,6 +2160,16 @@
               "t": "Otwórz link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otwiera się w nowej zakładce",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicjowanie...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nie ma mapy. Otwórz ustawienia tego widgetu i wybierz mapę pod \"Map widget\".",
@@ -1979,16 +2209,16 @@
           }
         },
         "pt-br": {
-          "file": "2f3a3b97140d",
+          "file": "4854a8174257",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2020,6 +2250,16 @@
               "t": "Abrir link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, abre em uma nova aba",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicializando...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nenhum mapa ligado. Abra as configurações deste widget e escolha seu mapa em \"Map widget\".",
@@ -2059,16 +2299,16 @@
           }
         },
         "pt-pt": {
-          "file": "e6bbcaa7f039",
+          "file": "7cb8f94b220d",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2105,6 +2345,16 @@
               "t": "Abrir link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, abre em uma nova aba",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicializando...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nenhum mapa ligado. Abra as configurações deste widget e escolha seu mapa em \"Map widget\".",
@@ -2144,16 +2394,16 @@
           }
         },
         "ro": {
-          "file": "da57fa746ff5",
+          "file": "f0b0c21e7caf",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2185,6 +2435,16 @@
               "t": "Deschide legătura",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, deschide într-o filă nouă",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Iniţializez...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nicio hartă legată. Deschideți acest widget setări și alegeți harta ta sub",
@@ -2224,16 +2484,16 @@
           }
         },
         "ru": {
-          "file": "98b0a93b9df3",
+          "file": "6076bb6741f9",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2265,6 +2525,16 @@
               "t": "Открытая ссылка",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}Открывается в новой вкладке",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Инициировать...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Никакой карты. Откройте настройки этого виджета и выберите свою карту в разделе «Карта виджета».",
@@ -2304,16 +2574,16 @@
           }
         },
         "sk": {
-          "file": "7d0d7fb0be5c",
+          "file": "de96492cd3ac",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2345,6 +2615,16 @@
               "t": "Otvoriť odkaz",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otvorí sa v novej karte",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicializácia...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Žiadna mapa spojená. Otvorte tento widgety nastavenia a vyberte si mapu pod",
@@ -2384,16 +2664,16 @@
           }
         },
         "sl": {
-          "file": "598898952c18",
+          "file": "fdc5083d9adc",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2425,6 +2705,16 @@
               "t": "Odpri povezavo",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, odpre v novem zavihku",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Začenjam...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Ni povezave z zemljevidom. Odprite nastavitve tega gradnika in izberite zemljevid pod “Map widget”.",
@@ -2464,16 +2754,16 @@
           }
         },
         "sr": {
-          "file": "447e0edcf622",
+          "file": "8fb437e7918c",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2505,6 +2795,16 @@
               "t": "Otvori link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otvara se u novom tabu",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicijalizujem...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nema mape. Otvorite postavke ovog grafičkog elementa i izaberite mapu pod “Map widget”.",
@@ -2544,16 +2844,16 @@
           }
         },
         "sv": {
-          "file": "a721ecbe4b15",
+          "file": "9f446fdce5dc",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2585,6 +2885,16 @@
               "t": "Öppen länk",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}Öppnar i en ny flik",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Initialisera...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Ingen karta länkad. Öppna denna widget inställningar och välj din karta under \"Map widget\".",
@@ -2624,16 +2934,16 @@
           }
         },
         "th": {
-          "file": "ac9c773eeee9",
+          "file": "33ab78ac5931",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2670,6 +2980,16 @@
               "t": "เปิดลิงก์",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}เปิดในแท็บใหม่",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "กําลังเริ่มการใช้งาน...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "ไม่มีแผนที่เชื่อมโยง เปิดการตั้งค่าวิดเจ็ตนี้ และเลือกแผนที่ของคุณภายใต้ “วิดเจ็ต Map\".",
@@ -2709,16 +3029,16 @@
           }
         },
         "tr": {
-          "file": "146b9d977fb9",
+          "file": "373c16318326",
           "counts": {
             "esri": 14,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2755,6 +3075,16 @@
               "t": "Açık bağlantı",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}Yeni bir sekmede açılır",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Başlangıç...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Hiçbir harita bağlantılı değildir. Bu widget'ın ayarları açın ve haritanızı “Map widget” altında seçin.",
@@ -2794,16 +3124,16 @@
           }
         },
         "zh-cn": {
-          "file": "05bd64710874",
+          "file": "1aa15d54a20c",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2835,6 +3165,16 @@
               "t": "打开链接",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label},在新标签中打开",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "正在初始化...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "无地图链接 。 打开此部件的设置, 在“ 映射部件” 下选择您的地图 。",
@@ -2874,16 +3214,16 @@
           }
         },
         "uk": {
-          "file": "b068294c962d",
+          "file": "5ab0979367f6",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2915,6 +3255,16 @@
               "t": "Відкрити посилання",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, відкриває в новій вкладці",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Навігація...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Немає підключених карт. Відкрийте налаштування віджету та оберіть карту під назвою «Map віджет».",
@@ -2954,16 +3304,16 @@
           }
         },
         "vi": {
-          "file": "21739bc271f7",
+          "file": "89a9b159007a",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2995,6 +3345,16 @@
               "t": "Mở liên kết",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}mở trang mới",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Đang sở khởi...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Không có bản đồ liên kết. Mở thiết lập của thiết lập thiết lập ô điều khiển này và chọn bản đồ dưới “Map ô điều khiển.",
@@ -3034,16 +3394,16 @@
           }
         },
         "zh-hk": {
-          "file": "b25689337c4d",
+          "file": "6b7f7dea364e",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3075,6 +3435,16 @@
               "t": "開啟連結",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label},在新分頁中開啟",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "初始化中...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "沒有地圖連結 。 開啟此元件的設定, 在「 映射元件」 下選擇您的地圖 。",
@@ -3114,16 +3484,16 @@
           }
         },
         "zh-tw": {
-          "file": "b25689337c4d",
+          "file": "6b7f7dea364e",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 12,
+            "machine": 14,
             "stale": 0,
-            "missing": 2
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3155,6 +3525,16 @@
               "t": "開啟連結",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label},在新分頁中開啟",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "初始化中...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "沒有地圖連結 。 開啟此元件的設定, 在「 映射元件」 下選擇您的地圖 。",
@@ -3447,16 +3827,16 @@
       },
       "locales": {
         "ar": {
-          "file": "47d017574dd8",
+          "file": "9d62da23a884",
           "counts": {
             "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -4364,24 +4744,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "ابحث عن عنوان",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "الموقع",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "وصلة مفتوحة",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "لم يتم العثور على تشكيلة",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "اكس إم إل فارغ",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "No XML parser available in this environment.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "(إكس إم إل) لا يمكن قراءته",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "ليس ملف البحث (الذرة) متوقع(أ) {root} عنصر الجذر",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "bg": {
-          "file": "af5d987636f5",
+          "file": "3abe73e301f0",
           "counts": {
             "esri": 56,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -5274,10 +5689,45 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Търсене на адрес",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Локатор",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Отваряне на връзка",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Не е намерена конфигурация.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Празен XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Няма XML парсер в тази среда.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Неправилен XML. Не може да се прочете.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Не е файл за търсене (Custom). Очаквано {root} коренов елемент.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
@@ -6172,16 +6622,16 @@
           }
         },
         "ca": {
-          "file": "4b651169d6ca",
+          "file": "43cd30107d99",
           "counts": {
             "esri": 52,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "searchExample": {
@@ -7084,24 +7534,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Cerca una adreça",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Obre l' enllaç",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "No s' ha trobat cap configuració.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML buit.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "No hi ha analitzador XML disponible en aquest entorn.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML mal format. No es pot llegir.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "No és un fitxer de configuració de cerca (A mida). S' esperava un {root} Element arrel.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "cs": {
-          "file": "2091a0c2710d",
+          "file": "9e6daafa96cf",
           "counts": {
             "esri": 51,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "resultPanel": {
@@ -8009,24 +8494,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Hledat adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokátor",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otevřít odkaz",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nebyla nalezena žádná konfigurace.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prázdný XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "V tomto prostředí není k dispozici žádný XML parser.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Zmatený XML. Nedalo se to přečíst.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Není konfigurační soubor Vyhledávání (Custom). Očekávané {root} root element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "da": {
-          "file": "af0de19f02fb",
+          "file": "a8b7e7f7bb17",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 182,
+            "machine": 189,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -8934,24 +9454,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Søg efter en adresse",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokalisering",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Åbn link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Ingen konfiguration fundet.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tom XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Ingen XML parser tilgængelig i dette miljø.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Misdannet XML. Det kunne ikke læses.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Ikke en indstillingsfil til søgning (Brugerdefineret). Forventede a {root} root element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "de": {
-          "file": "7f2e38b13922",
+          "file": "493ea9cf49de",
           "counts": {
             "esri": 53,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 181,
+            "machine": 188,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -9864,24 +10419,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Suche nach einer Adresse",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Offener Link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Keine Konfiguration gefunden.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Leeres XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Kein XML-Parser in dieser Umgebung verfügbar.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Falsches XML. Es konnte nicht gelesen werden.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Keine Search (Custom) Config-Datei. Voraussichtlich a {root} Wurzelelement.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "el": {
-          "file": "72c9fafd8bea",
+          "file": "6eee1ef02b47",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -10774,24 +11364,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Αναζήτηση διεύθυνσης",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Εντοπιστής",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Άνοιγμα δεσμού",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Δε βρέθηκαν ρυθμίσεις.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Κενό XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Δεν υπάρχει αναλυτής XML σε αυτό το περιβάλλον.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Λανθασμένη XML. Δεν μπορούσε να διαβαστεί.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Δεν υπάρχει αρχείο ρυθμίσεων αναζήτησης (Custom). Αναμενόμενο {root} ριζικό στοιχείο.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "es": {
-          "file": "0cb13f796e50",
+          "file": "87a2f13561c7",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -11684,24 +12309,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Buscar una dirección",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Localizador",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Enlace abierto",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "No hay configuración encontrada.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML vacío.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "No hay parser XML disponible en este entorno.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML malformado. No se podía leer.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "No es un archivo de configuración de Search (Custom). Se espera un {root} elemento raíz.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "et": {
-          "file": "9675e2951692",
+          "file": "b0ca4f814023",
           "counts": {
             "esri": 55,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 183,
+            "machine": 190,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -12614,24 +13274,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Aadressi otsimine",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokaator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Ava link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Seadistusi ei leitud.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tühi XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Selles keskkonnas pole XML-parser saadaval.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Vigane XML. Seda ei saanud lugeda.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Mitte otsingu (Custom) seadistustefail. Oodati {root} juureelement.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "fi": {
-          "file": "d66291bf5ccc",
+          "file": "441e22cc7eba",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -13524,24 +14219,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Etsi osoitetta",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Sijainti",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Avoin linkki",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Konfiguraatiota ei löytynyt.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tyhjä XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "XML-parseria ei ole saatavilla tässä ympäristössä.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Epämuodostunut XML. Sitä ei voitu lukea.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Ei hakutiedostoa (Muokkaa) config-tiedostoa. Odotettu {root} peruselementti.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "fr": {
-          "file": "136ee5d996c5",
+          "file": "5d155275979f",
           "counts": {
             "esri": 53,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 5,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "searchResult": {
@@ -14459,24 +15189,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Rechercher une adresse",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Indice",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Ouvrir le lien",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Aucune configuration trouvée.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Videz XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Aucun analyseur XML disponible dans cet environnement.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML déformé. Il n'a pas pu être lu.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Pas un fichier de configuration de recherche (sur mesure). Résultats escomptés {root} élément racine.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "he": {
-          "file": "accf3ed57ee1",
+          "file": "71b3a375c872",
           "counts": {
             "esri": 55,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -15379,24 +16144,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "חיפוש כתובת",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "קישור פתוח",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "שום תצורה לא נמצאה",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML ריק",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "אין XML זמין בסביבה זו.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML לא ניתן לקרוא.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "לא קובץ חיפוש (Custom). מצפה {root} אלמנט שורש",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "hr": {
-          "file": "01d3ced62d5a",
+          "file": "cba33e1410b9",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 178,
+            "machine": 185,
             "stale": 0,
-            "missing": 8
+            "missing": 1
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -16284,24 +17084,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Traži adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otvori poveznicu",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Konfiguracija nije pronađena.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prazni XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "XML parser nije dostupan u ovom okruženju.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Neispravan XML. Ne može se pročitati.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nije konfiguracijska datoteka za pretraživanje (Custom). Očekivao sam element {root} korijena.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "hu": {
-          "file": "9403f0db1526",
+          "file": "b3ea35b25c15",
           "counts": {
             "esri": 58,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -17194,24 +18029,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Cím keresése",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Helymeghatározó",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Megnyitás",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nem található konfiguráció.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Üres XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Ebben a környezetben nincs XML elemező.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Hibás XML. Nem lehetett olvasni.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nem egy Search (Custom) config fájl. Várt {root} gyökér elem.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "id": {
-          "file": "a01869e6beee",
+          "file": "5b87a582f363",
           "counts": {
             "esri": 53,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 183,
+            "machine": 190,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "styleLinear": {
@@ -18124,24 +18994,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Cari alamat",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokasi",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Buka tautan",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Tak ditemukan konfigurasi.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML kosong.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Parser XML tidak tersedia dalam lingkungan ini.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML rusak. Ini tidak bisa dibaca.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Bukan berkas konfigurasi Pencarian (Ubahan). Diduga {root} elemen akar.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "it": {
-          "file": "86719ca58338",
+          "file": "7e657ecf821e",
           "counts": {
             "esri": 56,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -19034,24 +19939,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Cerca un indirizzo",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locazione",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Apri il link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nessuna configurazione trovata.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Vuoto XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Nessun parser XML disponibile in questo ambiente.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML malformato. Non poteva essere letto.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Non un file di configurazione Search (Custom). Preveduto un {root} elemento radice.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "ja": {
-          "file": "1f180c7c707d",
+          "file": "ba05313a3b90",
           "counts": {
             "esri": 55,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -19954,24 +20894,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "アドレスを検索",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "ログイン",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "サイトマップ",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "構成が見つかりません。",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML を空にします。",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "この環境ではXMLパーサは使用できません。",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "変形したXML。 読むことができませんでした。",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "検索(カスタム)設定ファイルではなく。 期待される {root} ルート要素。",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "ko": {
-          "file": "d3ddac92f96d",
+          "file": "94e01447a2ae",
           "counts": {
             "esri": 55,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -20874,24 +21849,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "자주 묻는 질문",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "회사 소개",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "관련 링크",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "설정이 없습니다.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "빈 XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "이 환경에서 XML 파서가 없습니다.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "악성 XML. 그것은 읽을 수 없습니다.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Search (Custom) 설정 파일이 아닙니다. 견적 요청 {root} 루트 요소.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "lt": {
-          "file": "75cac4b8fbc2",
+          "file": "cee03956fbe5",
           "counts": {
             "esri": 58,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -21784,24 +22794,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Ieškoti adreso",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokatorius",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Atvira nuoroda",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nerasta konfigūracija.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tuščias XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Šioje aplinkoje nėra XML analizatoriaus.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Neformuotas XML. Jo nepavyko perskaityti.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Ne paieškos (Custom) konfigūracijos failas. Tikėtinas a {root} šaknies elementas.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "lv": {
-          "file": "129931304e91",
+          "file": "9266ef2a5336",
           "counts": {
             "esri": 55,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -22694,24 +23739,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Meklēt adresi",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Vieta",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Atvērt saiti",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Konfigurācija nav atrasta.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tukšs XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Šajā vidē nav pieejams XML parsētājs.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Kļūdains XML. To nevarēja nolasīt.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nav meklēšanas (Muitas) konfigurācijas fails. a {root} saknes elements.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "no": {
-          "file": "96a408dc14da",
+          "file": "35b5364e3c90",
           "counts": {
             "esri": 54,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 181,
+            "machine": 188,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -23614,24 +24694,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Søk etter adresse",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Åpne lenke",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Ingen oppsett funnet.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tom XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Ingen XML-tolker tilgjengelig i dette miljøet.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Feilaktig XML. Det kan ikke leses.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Ikke en konfigurationsfil for søk (Custom) Forventet a {root} Root element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "nl": {
-          "file": "96ec8f413169",
+          "file": "c01b002b0b00",
           "counts": {
             "esri": 52,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 183,
+            "machine": 190,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "searchCompact": {
@@ -24544,24 +25659,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Zoek naar een adres",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Verwijzing openen",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Geen configuratie gevonden.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Lege XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Geen XML parser beschikbaar in deze omgeving.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Onjuiste XML. Het kon niet worden gelezen.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Geen configuratiebestand voor zoeken (Aangepast) Verwacht {root} root element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "pl": {
-          "file": "d948321429c2",
+          "file": "b3aea06075a5",
           "counts": {
             "esri": 55,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -25454,24 +26604,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Szukaj adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokalizator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otwórz link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nie znaleziono konfiguracji.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Pusty XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Brak parsera XML w tym środowisku.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Nieprawidłowe XML. Nie można go odczytać.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nie plik konfiguracyjny Search (Custom). Spodziewany {root} pierwiastek root.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "pt-br": {
-          "file": "f60a14114a0a",
+          "file": "f944b9173462",
           "counts": {
             "esri": 54,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "styleLinear": {
@@ -26369,24 +27554,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Procure um endereço.",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Localização",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Abrir link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nenhuma configuração encontrada.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML vazio.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Nenhum analisador XML disponível neste ambiente.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML mal formado. Não podia ser lido.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Não é um arquivo de configuração. Esperado um {root} Elemento raiz.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "pt-pt": {
-          "file": "ae2ce904af4c",
+          "file": "ee53639f72b1",
           "counts": {
             "esri": 55,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "styleLinear": {
@@ -27284,24 +28504,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Procurar por um endereço",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Localizador",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Abrir link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nenhuma configuração encontrada.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML vazio.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Nenhum analisador XML disponível neste ambiente.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML mal formado. Não podia ser lido.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Não é um ficheiro de configuração de pesquisa (Personalizado). Esperado um {root} elemento raiz.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "ro": {
-          "file": "238009907f57",
+          "file": "b49316f61f8b",
           "counts": {
             "esri": 54,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 181,
+            "machine": 188,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "searchCompact": {
@@ -28204,24 +29459,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Caută o adresă",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Deschide legătura",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nicio configuraţie găsită.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML gol.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Niciun parser XML disponibil în acest mediu.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML malformat. Nu putea fi citit.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nu este un fișier de configurare Căutare (Custom). Preconizat a {root} element rădăcină.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "ru": {
-          "file": "10972be6f4af",
+          "file": "0d7f95bc7a32",
           "counts": {
             "esri": 54,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -29119,24 +30409,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Поиск по адресу",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "локатор",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Открытая ссылка",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Конфигурация не найдена.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Пустой XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "XML-парсер не доступен в этой среде.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Неправильный XML. Его нельзя было прочитать.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Нет файла конфигурации поиска (Custom). Ожидаемый a {root} Корневой элемент.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "sk": {
-          "file": "bad3864d9add",
+          "file": "ccfbad31ea09",
           "counts": {
             "esri": 54,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -30029,24 +31354,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Hľadať adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokalizátor",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otvoriť odkaz",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nenašla sa žiadna konfigurácia.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prázdny XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "V tomto prostredí nie je k dispozícii žiadny XML parser.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Zlé XML. Nepodarilo sa to prečítať.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nie je súbor pre vyhľadávanie (Custom). Očakávaný {root} koreňový prvok.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "sl": {
-          "file": "89d3d2c9857a",
+          "file": "76261c2d4702",
           "counts": {
             "esri": 58,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -30939,24 +32299,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Iskanje naslova",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Odpri povezavo",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Ni moč najti nastavitve.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prazen XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "V tem okolju ni razčlenjevalnika XML.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Nepravilen XML. Ni se dalo prebrati.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Ni nastavitvena datoteka za iskanje (Custom). Pričakovana a {root} korenski element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "sr": {
-          "file": "c7366286abfb",
+          "file": "a5210f56db3e",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -31849,24 +33244,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Traži adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otvori link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Nije pronaðena konfiguracija.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prazni XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "U ovom okruženju nema dostupnog XML parsera.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Neispravan XML, ne može se proèitati.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nije datoteka za podešavanje (Custom). Očekivan je element korijena {root}.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "sv": {
-          "file": "07430f4f7479",
+          "file": "7069a5c5a4ef",
           "counts": {
             "esri": 55,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 181,
+            "machine": 188,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -32769,24 +34199,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Sök efter en adress",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Öppen länk",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Ingen konfiguration hittades.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Tomma XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Ingen XML parser tillgänglig i denna miljö.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Malformerad XML. Det kunde inte läsas.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Inte en Sök (Custom) konfig fil. Förväntat en {root} root element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "th": {
-          "file": "5f0d589d26de",
+          "file": "0fb019c38794",
           "counts": {
             "esri": 52,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 4,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "notSetCorrectly": {
@@ -33699,24 +35164,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "ค้นหาที่อยู่",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "ตัวบันทึกการทํางาน",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "เปิดลิงก์",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "ไม่พบการปรับแต่ง",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML ว่าง",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "ไม่มีตัววิเคราะห์ XML ในสภาพแวดล้อมนี้",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "รูปแบบ XML ไม่ถูกต้อง อ่านไม่ออก",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "ไม่ใช่แฟ้มปรับแต่งการค้นหา (Custom) คาดว่าจะ {root} องค์ประกอบราก",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "tr": {
-          "file": "c6f4148e8ee5",
+          "file": "035a76b3797c",
           "counts": {
             "esri": 54,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 180,
+            "machine": 187,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "searchResult": {
@@ -34619,24 +36119,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Bir adres için arama",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Açık bağlantı",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Hiçbir yapılandırma bulunamadı.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Boş XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Bu ortamda XML . mevcut değil.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Malform XML. Okunamadı.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Bir Arama (Müşteri) yapılandırma dosyası değil. Bekledi {root} Kök element.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "zh-cn": {
-          "file": "7e8909218e86",
+          "file": "d9d61322b313",
           "counts": {
             "esri": 54,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -35539,24 +37074,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "寻找地址",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "定位器",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "打开链接",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "未找到配置 。",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "空 XML 键 。",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "在此环境中没有可用的 XML 解析器 。",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML 格式错误 。 无法读取。",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "不是搜索( Custom) 配置文件 。 预期a {root} 根元素。",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "uk": {
-          "file": "a0e77ed6c31f",
+          "file": "9b0126a31916",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -36449,24 +38019,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Пошук за адресою",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Локатор",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Відкрити посилання",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Не знайдено конфігурації.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Empty XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Немає XML-парази доступні в цьому середовищі.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Малформований XML. Не можна прочитати.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Не файл налаштувань (Custom) Очікується {root} кореневий елемент.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "vi": {
-          "file": "92ccd7c29a4c",
+          "file": "f9ffab2551d3",
           "counts": {
             "esri": 56,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -37359,24 +38964,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Tìm địa chỉ",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Locator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Mở liên kết",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Không tìm thấy cấu hình.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "XML rỗng.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Không có bộ phân tích XML sẵn sàng trong môi trường này.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "XML sai. Không thể đọc được.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Không tìm thấy tập tin cấu hình « Tìm kiếm ». Mong đợi a {root} Nguyên tố gốc.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "zh-hk": {
-          "file": "ad71071fc143",
+          "file": "c004528d15e6",
           "counts": {
             "esri": 56,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -38279,24 +39919,59 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "搜尋地址",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "定位器",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "開啟連結",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "未找到配置 。",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "空 XML 。",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "此環境中沒有可用的 XML 解析器 。",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "不正確的 XML 。 無法讀取 。",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "不是搜尋( Custom) 設定檔 。 预期a {root} 根元素。",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },
         "zh-tw": {
-          "file": "ad71071fc143",
+          "file": "c004528d15e6",
           "counts": {
             "esri": 56,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 2,
-            "machine": 179,
+            "machine": 186,
             "stale": 0,
-            "missing": 7
+            "missing": 0
           },
           "entries": {
             "locatorSourceErrorHint": {
@@ -39199,10 +40874,45 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "搜尋地址",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "定位器",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "開啟連結",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "未找到配置 。",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "空 XML 。",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "此環境中沒有可用的 XML 解析器 。",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "不正確的 XML 。 無法讀取 。",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "不是搜尋( Custom) 設定檔 。 预期a {root} 根元素。",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         }

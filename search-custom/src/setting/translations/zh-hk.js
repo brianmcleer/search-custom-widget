@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "匯入失敗 : {value1}",
         exportFailed: "匯出失敗:",
         importFailed: "匯入失敗 :",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "搜尋地址",
+        defaultLocatorName: "定位器",
         defaultLayerName: "圖層",
         openLink: "開啟連結",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "未找到配置 。",
+        xmlEmpty: "空 XML 。",
+        xmlNoParser: "此環境中沒有可用的 XML 解析器 。",
+        xmlMalformed: "不正確的 XML 。 無法讀取 。",
+        xmlWrongRoot: "不是搜尋( Custom) 設定檔 。 预期a {root} 根元素。"
       })
     }
   }

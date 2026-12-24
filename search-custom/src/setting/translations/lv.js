@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Neizdevās importēt: {value1}",
         exportFailed: "Eksportēšana neizdevās:",
         importFailed: "Neizdevās importēt:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Meklēt adresi",
+        defaultLocatorName: "Vieta",
         defaultLayerName: "Slānis",
         openLink: "Atvērt saiti",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Konfigurācija nav atrasta.",
+        xmlEmpty: "Tukšs XML.",
+        xmlNoParser: "Šajā vidē nav pieejams XML parsētājs.",
+        xmlMalformed: "Kļūdains XML. To nevarēja nolasīt.",
+        xmlWrongRoot: "Nav meklēšanas (Muitas) konfigurācijas fails. a {root} saknes elements."
       })
     }
   }

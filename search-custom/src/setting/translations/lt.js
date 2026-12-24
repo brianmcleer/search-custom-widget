@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Importuoti nepavyko: {value1}",
         exportFailed: "Eksportuoti nepavyko:",
         importFailed: "Importuoti nepavyko:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Ieškoti adreso",
+        defaultLocatorName: "Lokatorius",
         defaultLayerName: "Sluoksnis",
         openLink: "Atvira nuoroda",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nerasta konfigūracija.",
+        xmlEmpty: "Tuščias XML.",
+        xmlNoParser: "Šioje aplinkoje nėra XML analizatoriaus.",
+        xmlMalformed: "Neformuotas XML. Jo nepavyko perskaityti.",
+        xmlWrongRoot: "Ne paieškos (Custom) konfigūracijos failas. Tikėtinas a {root} šaknies elementas."
       })
     }
   }

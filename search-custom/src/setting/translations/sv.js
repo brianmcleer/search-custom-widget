@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Import misslyckades: {value1}",
         exportFailed: "Exporten misslyckades:",
         importFailed: "Import misslyckades:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Sök efter en adress",
         defaultLocatorName: "Locator",
         defaultLayerName: "Lager",
         openLink: "Öppen länk",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Ingen konfiguration hittades.",
+        xmlEmpty: "Tomma XML.",
+        xmlNoParser: "Ingen XML parser tillgänglig i denna miljö.",
+        xmlMalformed: "Malformerad XML. Det kunde inte läsas.",
+        xmlWrongRoot: "Inte en Sök (Custom) konfig fil. Förväntat en {root} root element."
       })
     }
   }

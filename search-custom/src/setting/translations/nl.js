@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Importeren mislukt: {value1}",
         exportFailed: "Exporteren mislukt:",
         importFailed: "Importeren mislukt:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Zoek naar een adres",
         defaultLocatorName: "Locator",
         defaultLayerName: "Kaartlaag",
         openLink: "Verwijzing openen",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Geen configuratie gevonden.",
+        xmlEmpty: "Lege XML.",
+        xmlNoParser: "Geen XML parser beschikbaar in deze omgeving.",
+        xmlMalformed: "Onjuiste XML. Het kon niet worden gelezen.",
+        xmlWrongRoot: "Geen configuratiebestand voor zoeken (Aangepast) Verwacht {root} root element."
       })
     }
   }

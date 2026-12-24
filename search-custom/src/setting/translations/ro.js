@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Importul a eșuat: {value1}",
         exportFailed: "Export eşuat:",
         importFailed: "Importul a eșuat:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Caută o adresă",
         defaultLocatorName: "Locator",
         defaultLayerName: "Strat tematic",
         openLink: "Deschide legătura",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nicio configuraţie găsită.",
+        xmlEmpty: "XML gol.",
+        xmlNoParser: "Niciun parser XML disponibil în acest mediu.",
+        xmlMalformed: "XML malformat. Nu putea fi citit.",
+        xmlWrongRoot: "Nu este un fișier de configurare Căutare (Custom). Preconizat a {root} element rădăcină."
       })
     }
   }

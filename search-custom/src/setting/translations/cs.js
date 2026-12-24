@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Import selhal: {value1}",
         exportFailed: "Export se nezdařil:",
         importFailed: "Import selhal:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Hledat adresu",
+        defaultLocatorName: "Lokátor",
         defaultLayerName: "Vrstva",
         openLink: "Otevřít odkaz",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nebyla nalezena žádná konfigurace.",
+        xmlEmpty: "Prázdný XML.",
+        xmlNoParser: "V tomto prostředí není k dispozici žádný XML parser.",
+        xmlMalformed: "Zmatený XML. Nedalo se to přečíst.",
+        xmlWrongRoot: "Není konfigurační soubor Vyhledávání (Custom). Očekávané {root} root element."
       })
     }
   }

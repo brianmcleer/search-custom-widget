@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Імпорт не вдалося: {value1}",
         exportFailed: "Експорт не вдався:",
         importFailed: "Імпорт не вдалося:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Пошук за адресою",
+        defaultLocatorName: "Локатор",
         defaultLayerName: "Шар",
         openLink: "Відкрити посилання",
-        noConfigurationFound: "No configuration found.",
+        noConfigurationFound: "Не знайдено конфігурації.",
         xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        xmlNoParser: "Немає XML-парази доступні в цьому середовищі.",
+        xmlMalformed: "Малформований XML. Не можна прочитати.",
+        xmlWrongRoot: "Не файл налаштувань (Custom) Очікується {root} кореневий елемент."
       })
     }
   }

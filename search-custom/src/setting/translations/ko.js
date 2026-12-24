@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "수입 실패: {value1}",
         exportFailed: "내보내기에 실패했습니다:",
         importFailed: "수입 실패:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "자주 묻는 질문",
+        defaultLocatorName: "회사 소개",
         defaultLayerName: "레이어",
         openLink: "관련 링크",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "설정이 없습니다.",
+        xmlEmpty: "빈 XML.",
+        xmlNoParser: "이 환경에서 XML 파서가 없습니다.",
+        xmlMalformed: "악성 XML. 그것은 읽을 수 없습니다.",
+        xmlWrongRoot: "Search (Custom) 설정 파일이 아닙니다. 견적 요청 {root} 루트 요소."
       })
     }
   }

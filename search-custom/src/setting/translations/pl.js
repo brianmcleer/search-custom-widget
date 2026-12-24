@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Importuj nieudany: {value1}",
         exportFailed: "Eksport nie powiódł się:",
         importFailed: "Importuj nieudany:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "Szukaj adresu",
+        defaultLocatorName: "Lokalizator",
         defaultLayerName: "Warstwa",
         openLink: "Otwórz link",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Nie znaleziono konfiguracji.",
+        xmlEmpty: "Pusty XML.",
+        xmlNoParser: "Brak parsera XML w tym środowisku.",
+        xmlMalformed: "Nieprawidłowe XML. Nie można go odczytać.",
+        xmlWrongRoot: "Nie plik konfiguracyjny Search (Custom). Spodziewany {root} pierwiastek root."
       })
     }
   }

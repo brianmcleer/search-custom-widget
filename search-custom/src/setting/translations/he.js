@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "ייבוא נכשל: {value1}",
         exportFailed: "הייצוא נכשל:",
         importFailed: "ייבוא נכשל:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "חיפוש כתובת",
         defaultLocatorName: "Locator",
         defaultLayerName: "שכבה",
         openLink: "קישור פתוח",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "שום תצורה לא נמצאה",
+        xmlEmpty: "XML ריק",
+        xmlNoParser: "אין XML זמין בסביבה זו.",
+        xmlMalformed: "XML לא ניתן לקרוא.",
+        xmlWrongRoot: "לא קובץ חיפוש (Custom). מצפה {root} אלמנט שורש"
       })
     }
   }

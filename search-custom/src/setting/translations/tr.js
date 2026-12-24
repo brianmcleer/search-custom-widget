@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "İthalat başarısız oldu: {value1}",
         exportFailed: "Dışa aktarma başarısız:",
         importFailed: "İthalat başarısız oldu:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Bir adres için arama",
         defaultLocatorName: "Locator",
         defaultLayerName: "Katman",
         openLink: "Açık bağlantı",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Hiçbir yapılandırma bulunamadı.",
+        xmlEmpty: "Boş XML.",
+        xmlNoParser: "Bu ortamda XML . mevcut değil.",
+        xmlMalformed: "Malform XML. Okunamadı.",
+        xmlWrongRoot: "Bir Arama (Müşteri) yapılandırma dosyası değil. Bekledi {root} Kök element."
       })
     }
   }

@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "فشل الواردات: {value1}",
         exportFailed: "فشل التصدير:",
         importFailed: "فشل الواردات:",
-        defaultAllPlaceholder: "Search for an address",
-        defaultLocatorName: "Locator",
+        defaultAllPlaceholder: "ابحث عن عنوان",
+        defaultLocatorName: "الموقع",
         defaultLayerName: "الطبقة",
         openLink: "وصلة مفتوحة",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
+        noConfigurationFound: "لم يتم العثور على تشكيلة",
+        xmlEmpty: "اكس إم إل فارغ",
         xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        xmlMalformed: "(إكس إم إل) لا يمكن قراءته",
+        xmlWrongRoot: "ليس ملف البحث (الذرة) متوقع(أ) {root} عنصر الجذر"
       })
     }
   }

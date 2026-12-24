@@ -239,15 +239,15 @@ System.register([], function (e) {
         importFailedValue1: "Nhập thất bại: {value1}",
         exportFailed: "Xuất không thành công:",
         importFailed: "Nhập thất bại:",
-        defaultAllPlaceholder: "Search for an address",
+        defaultAllPlaceholder: "Tìm địa chỉ",
         defaultLocatorName: "Locator",
         defaultLayerName: "Lớp",
         openLink: "Mở liên kết",
-        noConfigurationFound: "No configuration found.",
-        xmlEmpty: "Empty XML.",
-        xmlNoParser: "No XML parser available in this environment.",
-        xmlMalformed: "Malformed XML. It could not be read.",
-        xmlWrongRoot: "Not a Search (Custom) config file. Expected a {root} root element."
+        noConfigurationFound: "Không tìm thấy cấu hình.",
+        xmlEmpty: "XML rỗng.",
+        xmlNoParser: "Không có bộ phân tích XML sẵn sàng trong môi trường này.",
+        xmlMalformed: "XML sai. Không thể đọc được.",
+        xmlWrongRoot: "Không tìm thấy tập tin cấu hình « Tìm kiếm ». Mong đợi a {root} Nguyên tố gốc."
       })
     }
   }
