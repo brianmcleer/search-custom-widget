@@ -219,16 +219,16 @@
           }
         },
         "bs": {
-          "file": "8db660e8dbc1",
+          "file": "bb4bd2f5fcb6",
           "counts": {
             "esri": 15,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 1,
-            "machine": 11,
+            "machine": 13,
             "stale": 0,
-            "missing": 3
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -255,6 +255,16 @@
               "t": "Otvori link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "opensInNewTab": {
+              "t": "{label}, otvara se u novoj kartici",
+              "src": "machine",
+              "h": "bb890aedae92"
+            },
+            "initializing": {
+              "t": "Inicijaliziram...",
+              "src": "machine",
+              "h": "2daef19354e7"
             },
             "noMapLinkedOpenThisWidget": {
               "t": "Nijedna mapa nije povezana. Otvori postavke ovog grafičkog elementa i izaberi svoju kartu pod \\\"Map widget\\\".",
@@ -5732,16 +5742,16 @@
           }
         },
         "bs": {
-          "file": "7c07a7be165e",
+          "file": "23b732b4326f",
           "counts": {
             "esri": 57,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 175,
+            "machine": 182,
             "stale": 0,
-            "missing": 11
+            "missing": 4
           },
           "entries": {
             "advancedConfigurationValueJson": {
@@ -6614,10 +6624,45 @@
               "src": "machine",
               "h": "3d4acf618bf3"
             },
+            "defaultAllPlaceholder": {
+              "t": "Traži adresu",
+              "src": "machine",
+              "h": "e1f184da817d"
+            },
+            "defaultLocatorName": {
+              "t": "Lokator",
+              "src": "machine",
+              "h": "029c39972ba6"
+            },
             "openLink": {
               "t": "Otvori link",
               "src": "machine",
               "h": "d2de1a2831e7"
+            },
+            "noConfigurationFound": {
+              "t": "Konfiguracija nije pronađena.",
+              "src": "machine",
+              "h": "5ab8eff0d71e"
+            },
+            "xmlEmpty": {
+              "t": "Prazni XML.",
+              "src": "machine",
+              "h": "08ea40c4466f"
+            },
+            "xmlNoParser": {
+              "t": "Nema dostupnog XML programa za obradu u ovom okruženju.",
+              "src": "machine",
+              "h": "7c64918d5c1f"
+            },
+            "xmlMalformed": {
+              "t": "Neispravan XML. Nije mogao biti pročitan.",
+              "src": "machine",
+              "h": "9b9aabe67171"
+            },
+            "xmlWrongRoot": {
+              "t": "Nije datoteka za pretragu (Custom) podešavanja. Očekivao sam element {root} root.",
+              "src": "machine",
+              "h": "c8e4a5acf1d4"
             }
           }
         },

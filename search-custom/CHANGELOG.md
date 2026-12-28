@@ -2,6 +2,10 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.22.2 (2026-12-28)
+
+- Accessibility (WCAG 2.1 AA): the widget now loads the shared accessibility patch (`src/shared/a11y-patch.ts` 1.0.0) once per page. It corrects markup in Esri's own parts that fails axe 4.10.2 scans and has no setting: the builder Window (`aria-modal` on `role="document"`, dialog named only "Window"), the Views Navigation and Menu widgets (`role="menu"` around a tab list), nested group layers in the layer list (`treegrid` inside `rowgroup`), unnamed dropdown buttons, and Text widgets that scroll with no keyboard access. It does not run in the builder. Set `window.__cgjA11yPatchOff = true` to switch it off. Re-check after each Experience Builder upgrade.
+
 ## 1.22.1 (2026-12-04)
 
 - Esri check (WIDGETHANDOFF Section 22) against Experience Builder 1.22, ArcGIS Maps SDK for JavaScript (`@arcgis/core`) 5.2.0.

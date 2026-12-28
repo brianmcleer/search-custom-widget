@@ -21,6 +21,7 @@ import {
 } from './custom-search'
 import { beacon } from '../shared/beacon'
 import type { BeaconHandle } from '../shared/beacon'
+import { installA11yPatch } from '../shared/a11y-patch'
 import './widget.scss'
 import __i18nDefaults from './translations/default'
 import { __setIntl, __tc } from './i18n-t'
@@ -191,6 +192,10 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     }
 
     useEffect(() => { beaconRef.current = beacon.init(props) }, [])
+
+    // Shared accessibility patch for Esri's own markup (see shared/a11y-patch.ts).
+    // Installs once per page no matter how many widgets call it.
+    useEffect(() => { installA11yPatch() }, [])
 
     // Plain JS copy of the immutable config block.
     const custom: CustomSearchConfig | undefined = config?.customConfig
