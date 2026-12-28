@@ -21,7 +21,7 @@ generates.
 ### Generated popups & links (`src/runtime/custom-search.ts`)
 - Removed the "Click here" link pattern. Default link text is now descriptive
   ("Open link"), and every generated link carries an `aria-label` of the form
-  "<field>, opens in a new tab" so the link purpose and new-tab behavior are
+  "<link text>: <field>, opens in a new tab" so the link purpose and new-tab behavior are
   clear (WCAG 2.4.4, 3.2.5). This applies to the auto-generated Arcade popup,
   the spatial-lookup field lists, and static lines.
 - External links use `rel="noopener noreferrer"`.

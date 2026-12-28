@@ -98,7 +98,8 @@ export const formatUrlValueJS = (
   const rule = rules.find(r => matches(lower, r))
   const href = rule && rule.baseUrl ? `${rule.baseUrl}${value}` : value
   const text = (rule && rule.linkText) || __t("openLink")
-  const aria = __t("opensInNewTab", { label })
+  // The accessible name starts with the visible link text (WCAG 2.5.3).
+  const aria = __t("opensInNewTab", { label: `${text}: ${label}` })
   return `<div style="margin:0;padding:0;line-height:1.2;"><b>${escapeHtml(label)}:</b> ` +
     `<a target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(aria)}" href="${escapeAttr(safeHref(href))}">${escapeHtml(text)}</a></div>`
 }
@@ -127,6 +128,7 @@ export const buildArcadeExpression = (config: CustomSearchConfig): string => {
   const newTabPrefix = escapeArcade(escapeAttr(ntPre))
   const newTabSuffix = escapeArcade(escapeAttr(ntPost))
   const defaultLinkText = escapeArcade(escapeHtml(__t("openLink")))
+  const defaultLinkTextAttr = escapeArcade(escapeAttr(__t("openLink")))
 
   // isURLValue() body
   const isUrlChecks = rules.map(r => {
@@ -142,10 +144,11 @@ export const buildArcadeExpression = (config: CustomSearchConfig): string => {
     const p = escapeArcade(r.pattern.toLowerCase())
     const n = r.pattern.length
     const text = escapeArcade(escapeHtml(__tc(r.linkText, "openLink")))
+    const textAttr = escapeArcade(escapeAttr(__tc(r.linkText, "openLink")))
     const href = r.baseUrl
       ? `"${escapeArcade(r.baseUrl)}" + valText`
       : 'valText'
-    const ret = `return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}" + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(${href}) + "'>${text}</a><br/>";`
+    const ret = `return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}${textAttr}: " + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(${href}) + "'>${text}</a><br/>";`
     if (r.matchType === 'startsWith') return `if (Left(lowerValue, ${n}) == "${p}") { ${ret} }`
     if (r.matchType === 'endsWith') return `if (Right(lowerValue, ${n}) == "${p}") { ${ret} }`
     return `if (Find("${p}", lowerValue) != -1) { ${ret} }`
@@ -167,7 +170,7 @@ function formatURL(urlLabel, urlValue) {
     var valText = Text(urlValue);
     var lowerValue = Lower(valText);
     ${formatChecks ? formatChecks + '\n    else ' : ''}{
-        return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}" + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(valText) + "'>${defaultLinkText}</a><br/>";
+        return "<b>" + escHtml(urlLabel) + ":</b> <a target='_blank' rel='noopener noreferrer' aria-label='${newTabPrefix}${defaultLinkTextAttr}: " + escAttr(urlLabel) + "${newTabSuffix}' href='" + escAttr(valText) + "'>${defaultLinkText}</a><br/>";
     }
 }
 
@@ -267,7 +270,7 @@ const buildInOutHtml = (
     for (const line of rule.staticLines || []) {
       if (line.isLink) {
         const href = line.href || line.value
-        const aria = __t("opensInNewTab", { label: line.label })
+        const aria = __t("opensInNewTab", { label: `${line.value}: ${line.label}` })
         html += `<div style="margin:0;padding:0;line-height:1.2;"><b>${line.label}:</b> ` +
           `<a target="_blank" rel="noopener noreferrer" aria-label="${escapeAttr(aria)}" href="${escapeAttr(safeHref(href))}">${line.value}</a></div>`
       } else {

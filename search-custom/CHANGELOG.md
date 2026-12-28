@@ -2,6 +2,11 @@
 
 Newest first. Every release bumps `manifest.json` and `package.json` together.
 
+## 1.22.3 (2026-12-28)
+
+- Accessibility (WCAG 2.5.3): the accessible name of each generated link now starts with its visible link text, in the form "<link text>: <field>, opens in a new tab". Before, the name held only the field, so it did not match what is on screen. This covers URL rule links (JS and Arcade), the default "Open link" text, and static lines.
+- Docs: `ACCESSIBILITY.md` shows the new form. Use descriptive link text in URL rules (for example "Open PDF"), not "Click here".
+
 ## 1.22.2 (2026-12-28)
 
 - Accessibility (WCAG 2.1 AA): the widget now loads the shared accessibility patch (`src/shared/a11y-patch.ts` 1.0.0) once per page. It corrects markup in Esri's own parts that fails axe 4.10.2 scans and has no setting: the builder Window (`aria-modal` on `role="document"`, dialog named only "Window"), the Views Navigation and Menu widgets (`role="menu"` around a tab list), nested group layers in the layer list (`treegrid` inside `rowgroup`), unnamed dropdown buttons, and Text widgets that scroll with no keyboard access. It does not run in the builder. Set `window.__cgjA11yPatchOff = true` to switch it off. Re-check after each Experience Builder upgrade.
